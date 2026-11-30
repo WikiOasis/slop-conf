@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261130-075711-f820
+run: 20261130-080402-8b26
 
-deployed-at: '2026-11-30T07:57:56+00:00'
+deployed-at: '2026-11-30T08:05:52+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: 8c3406f5bfd2b1aaf5bbbdaf5752cfa5de50430b
+config: d969bf919f810ff76ddc2aa746c17b4e2b8ad1de
 
 composer:
   '1.46':
@@ -2033,8 +2033,8 @@ repos:
     path: skins/Citizen
     url: https://github.com/StarCitizenTools/mediawiki-skins-Citizen
     branch: main
-    base: 0fa506dd6ffce2bc04cb43b1e4e5e0a8e0b563f3
-    head: 0fa506dd6ffce2bc04cb43b1e4e5e0a8e0b563f3
+    base: 584b8323832939757c995ea88c2b7af6fea9bc35
+    head: 584b8323832939757c995ea88c2b7af6fea9bc35
   versions/1.46/skins/CologneBlue:
     path: skins/CologneBlue
     url: https://github.com/wikimedia/mediawiki-skins-CologneBlue
@@ -4231,8 +4231,8 @@ repos:
     path: skins/Citizen
     url: https://github.com/StarCitizenTools/mediawiki-skins-Citizen
     branch: main
-    base: 0fa506dd6ffce2bc04cb43b1e4e5e0a8e0b563f3
-    head: 0fa506dd6ffce2bc04cb43b1e4e5e0a8e0b563f3
+    base: 584b8323832939757c995ea88c2b7af6fea9bc35
+    head: 584b8323832939757c995ea88c2b7af6fea9bc35
   versions/1.47/skins/CologneBlue:
     path: skins/CologneBlue
     url: https://github.com/wikimedia/mediawiki-skins-CologneBlue
