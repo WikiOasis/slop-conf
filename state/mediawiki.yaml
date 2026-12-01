@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261130-172949-45cf
+run: 20261201-102010-382d
 
-deployed-at: '2026-11-30T17:41:57+00:00'
+deployed-at: '2026-12-01T10:22:03+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: c48c13db4acb63fe5188113847a2555cf81fe6b1
+config: bfff9b60870eedf4f98c356fb361ac0347b391d1
 
 composer:
   '1.46':
@@ -329,8 +329,8 @@ repos:
     path: extensions/Compass
     url: https://github.com/WikiOasis/Compass
     branch: main
-    base: f42ace20852ea96761c19d89fb394b392713c6db
-    head: f42ace20852ea96761c19d89fb394b392713c6db
+    base: c874165d459abab505b003dddf23761feb7976a4
+    head: c874165d459abab505b003dddf23761feb7976a4
   versions/1.46/extensions/ContributionScores:
     path: extensions/ContributionScores
     url: https://github.com/wikimedia/mediawiki-extensions-ContributionScores
@@ -2517,8 +2517,8 @@ repos:
     path: extensions/Compass
     url: https://github.com/WikiOasis/Compass
     branch: main
-    base: f42ace20852ea96761c19d89fb394b392713c6db
-    head: f42ace20852ea96761c19d89fb394b392713c6db
+    base: c874165d459abab505b003dddf23761feb7976a4
+    head: c874165d459abab505b003dddf23761feb7976a4
   versions/1.47/extensions/ContributionScores:
     path: extensions/ContributionScores
     url: https://github.com/wikimedia/mediawiki-extensions-ContributionScores
