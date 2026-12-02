@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261201-102010-382d
+run: 20261202-065832-c0a2
 
-deployed-at: '2026-12-01T10:22:03+00:00'
+deployed-at: '2026-12-02T07:00:27+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: bfff9b60870eedf4f98c356fb361ac0347b391d1
+config: 4d51696dc75f6a01cff48eff5f4175ae907c2325
 
 composer:
   '1.46':
@@ -1703,8 +1703,8 @@ repos:
     path: extensions/Timeline
     url: https://github.com/wikimedia/mediawiki-extensions-Timeline
     branch: REL1_46
-    base: 153f59ebdecc7cd1329bb4801a969fd06afbc047
-    head: 153f59ebdecc7cd1329bb4801a969fd06afbc047
+    base: f27610800719974284534ae2622567aa4031a4f7
+    head: f27610800719974284534ae2622567aa4031a4f7
   versions/1.46/extensions/TimezoneConverter:
     path: extensions/TimezoneConverter
     url: https://github.com/samwilson/TimezoneConverter
@@ -3901,8 +3901,8 @@ repos:
     path: extensions/Timeline
     url: https://github.com/wikimedia/mediawiki-extensions-Timeline
     branch: REL1_47
-    base: c41a362c9763c5cfc5f4e048ea798077300dd58e
-    head: c41a362c9763c5cfc5f4e048ea798077300dd58e
+    base: b90d6f432dfc7a93b73ba33428d14314b8a3584b
+    head: b90d6f432dfc7a93b73ba33428d14314b8a3584b
   versions/1.47/extensions/TimezoneConverter:
     path: extensions/TimezoneConverter
     url: https://github.com/samwilson/TimezoneConverter
