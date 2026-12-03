@@ -112,6 +112,59 @@ projects:
             headers:
               - 'X-Forwarded-Proto: https'
 
+  wrapped:
+    type: service
+    path: wrapped-build
+    url: https://github.com/WikiOasis/Wrapped.git
+    branch: main
+    build:
+      - composer install --no-dev --no-interaction --no-progress --optimize-autoloader
+      - npm ci --no-audit --no-fund
+      # Also downloads and self-hosts Hanken Grotesk from fonts.bunny.net, so
+      # the build host needs to reach it.
+      - npm run build
+    deploy:
+      path: /srv/wrapped
+      roles:
+        - apps
+      owner: www-data:www-data
+      exclude:
+        - .git
+        - .slop
+        - /.env
+        - /.composer
+        - /.npm
+        - /node_modules
+        - /storage
+        - /bootstrap/cache
+        - /mediawiki
+        - /tests
+      once:
+        - sudo -n -u www-data /usr/bin/php8.4 {path}/artisan migrate --force
+      after-sync:
+        # Built stories are cached for hours; drop them so a deploy that
+        # changes the copy or a slide's shape shows up straight away.
+        - sudo -n -u www-data /usr/bin/php8.4 {path}/artisan cache:clear
+        - sudo -n -u www-data /usr/bin/php8.4 {path}/artisan optimize
+      checks:
+        host: wrapped.wikioasis.org
+        url: http://127.0.0.1
+        retries: 3
+        forbid:
+          - Whoops
+          - Server Error
+          - Fatal error
+        tests:
+          - name: health
+            path: /up
+            headers:
+              - 'X-Forwarded-Proto: https'
+          - name: landing
+            path: /
+            expect: WikiOasis Wrapped
+            headers:
+              - 'X-Forwarded-Proto: https'
+
   jobrunner:
     type: service
     path: jobrunner-build
