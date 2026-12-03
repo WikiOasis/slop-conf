@@ -1,0 +1,15 @@
+project: wrapped
+
+run: 20261203-182432-5bf9
+
+deployed-at: '2026-12-03T18:25:03+00:00'
+
+deployed-by: thomas@staging-us-east-021
+
+repos:
+  .:
+    path: .
+    url: https://github.com/WikiOasis/Wrapped.git
+    branch: main
+    base: 0423e36e8218fd0b53f1041f4fb33f75eb69b357
+    head: 0423e36e8218fd0b53f1041f4fb33f75eb69b357
