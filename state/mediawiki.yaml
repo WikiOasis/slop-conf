@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261202-065832-c0a2
+run: 20261203-182754-ff58
 
-deployed-at: '2026-12-02T07:00:27+00:00'
+deployed-at: '2026-12-03T18:29:43+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: 4d51696dc75f6a01cff48eff5f4175ae907c2325
+config: 203a132ca36380cca63eb24e06a9e82b4a2fdf68
 
 composer:
   '1.46':
@@ -1979,8 +1979,8 @@ repos:
     path: extensions/WikiOasisMagic
     url: https://github.com/WikiOasis/WikiOasisMagic
     branch: main
-    base: b6e6606eaf24153065976f4a1d0b2cd40868ed4e
-    head: b6e6606eaf24153065976f4a1d0b2cd40868ed4e
+    base: 0ddfa4aaa6c27ad58534fe0854a1de2a8289357f
+    head: 0ddfa4aaa6c27ad58534fe0854a1de2a8289357f
   versions/1.46/extensions/WikiOasisSafety:
     path: extensions/WikiOasisSafety
     url: https://github.com/WikiOasis/WikiOasisSafety
@@ -4177,8 +4177,8 @@ repos:
     path: extensions/WikiOasisMagic
     url: https://github.com/WikiOasis/WikiOasisMagic
     branch: main
-    base: b6e6606eaf24153065976f4a1d0b2cd40868ed4e
-    head: b6e6606eaf24153065976f4a1d0b2cd40868ed4e
+    base: 0ddfa4aaa6c27ad58534fe0854a1de2a8289357f
+    head: 0ddfa4aaa6c27ad58534fe0854a1de2a8289357f
   versions/1.47/extensions/WikiOasisSafety:
     path: extensions/WikiOasisSafety
     url: https://github.com/WikiOasis/WikiOasisSafety
