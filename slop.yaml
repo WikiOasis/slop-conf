@@ -30,10 +30,6 @@ projects:
       url: https://github.com/WikiOasis/mw-config.git
       branch: main
     versions:
-      '1.46':
-        core:
-          url: https://gerrit.wikimedia.org/r/mediawiki/core.git
-          branch: _version_
       '1.47':
         core:
           url: https://gerrit.wikimedia.org/r/mediawiki/core.git
