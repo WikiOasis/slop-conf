@@ -1,0 +1,49 @@
+diff --git a/includes/Hooks.php b/includes/Hooks.php
+index 7f7c27a..c256724 100644
+--- a/includes/Hooks.php
++++ b/includes/Hooks.php
+@@ -33,6 +33,24 @@ class Hooks {
+ 		}
+ 	}
+ 
++	/**
++	 * OutputPage::getTarget() was removed in MediaWiki 1.47, so work out the
++	 * target from MobileFrontend instead.
++	 *
++	 * @return string 'mobile' or 'desktop'
++	 */
++	private static function getOutputTarget(): string {
++		$services = MediaWikiServices::getInstance();
++		if ( !ExtensionRegistry::getInstance()->isLoaded( 'MobileFrontend' ) ||
++			!$services->hasService( 'MobileFrontend.Context' )
++		) {
++			return 'desktop';
++		}
++		return $services->getService( 'MobileFrontend.Context' )->shouldDisplayMobileView()
++			? 'mobile'
++			: 'desktop';
++	}
++
+ 	/**
+ 	 * @param OutputPage $out
+ 	 * @param Skin $skin
+@@ -52,7 +70,7 @@ class Hooks {
+ 		}
+ 
+ 		// why the hell is this not passed on to frontend by MF?!
+-		$out->addJsConfigVars( 'wgRPTarget', $out->getTarget() );
++		$out->addJsConfigVars( 'wgRPTarget', self::getOutputTarget() );
+ 
+ 		if ( !$config->get( 'RPFrontendEnabled' ) ) {
+ 			return;
+@@ -107,8 +125,8 @@ class Hooks {
+ 	public static function onSidebarBeforeOutput( Skin $skin, &$bar ) {
+ 		global $wgRPAddSidebarSection, $wgRPSidebarPosition;
+ 
+-		if ( !$wgRPAddSidebarSection || !Rating::canPageBeRated( $skin->getTitle() ) || $skin->getOutput()
+-				->getTarget() === 'mobile' ) {
++		if ( !$wgRPAddSidebarSection || !Rating::canPageBeRated( $skin->getTitle() ) ||
++				self::getOutputTarget() === 'mobile' ) {
+ 			return;
+ 		}
+ 
