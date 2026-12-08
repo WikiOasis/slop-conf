@@ -7,3 +7,7 @@ patches:
     path: extensions/StructuredNavigation
     patch: structurednavigation-json-schema-6.patch
     description: Allow justinrainbow/json-schema 6.x (MW 1.47 core pins 6.14.0, extension requires ~5.3)
+  - name: ratepage-getTarget-removed
+    path: extensions/RatePage
+    patch: ratepage-getTarget-removed.patch
+    description: OutputPage::getTarget() was removed in MW 1.47, use MobileFrontend context instead (fixes fatal Error on every page and api.php)
