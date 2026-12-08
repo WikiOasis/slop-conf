@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261208-202939-43bd
+run: 20261208-203816-41a8
 
-deployed-at: '2026-12-08T20:30:21+00:00'
+deployed-at: '2026-12-08T20:42:57+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: 471acbe9b907de1a5762cdee96ffe9211dd8221d
+config: 9a5d97a7acaf9ff9a3899db626c547e24f473e7f
 
 composer:
   '1.47':
@@ -1348,7 +1348,11 @@ repos:
     url: https://gitlab.com/nonsensopedia/extensions/ratepage
     branch: master
     base: dad70070ae9d8e83d9130098f61260f32d3ae500
-    head: dad70070ae9d8e83d9130098f61260f32d3ae500
+    head: d821bc199bcd8af9ae28564033185c3d0041ae59
+    patches:
+      - name: ratepage-getTarget-removed
+        source: patch ratepage-getTarget-removed.patch
+        description: OutputPage::getTarget() was removed in MW 1.47, use MobileFrontend context instead (fixes fatal Error on every page and api.php)
   versions/1.47/extensions/RealMe:
     path: extensions/RealMe
     url: https://github.com/wikimedia/mediawiki-extensions-RealMe
