@@ -1,32 +1,32 @@
 project: mediawiki
 
-run: 20261204-170344-e98d
+run: 20261208-200044-a29d
 
-deployed-at: '2026-12-04T17:08:58+00:00'
+deployed-at: '2026-12-08T20:06:21+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: a05ca6ba152183c4cf8c3a3bf3a1b245db3226ee
+config: f973bfeff7c8b950d5ffa5ce5bbfb9ee2123431d
 
 composer:
   '1.46':
-    inputs: 3b654f1aa14390299dcccb0b4e27a17d4c063a145771da9d14af53c015f4b40e
+    inputs: 29b4b3744eb724b65e0d3e0dcd73d24b90a81892071e53e9a5f252f712add2c1
   '1.47':
-    inputs: 53c23c9d615cef9d27af69a1f290cf02c778accd7c35cfdff4f78cf06a09b5e1
+    inputs: e2cc1271670f6b11424ccfa07f4965fe38906b9abeaee53ee1d50f15f0f8317d
 
 repos:
   config:
     path: config
     url: https://github.com/WikiOasis/mw-config.git
     branch: main
-    base: 807aeaad853202766f85646ef896ab0270ad3fdf
-    head: 807aeaad853202766f85646ef896ab0270ad3fdf
+    base: f91180b534fac3f2dc589ef0cf556b28746e5a67
+    head: f91180b534fac3f2dc589ef0cf556b28746e5a67
   versions/1.46:
     path: .
     url: https://gerrit.wikimedia.org/r/mediawiki/core.git
     branch: REL1_46
-    base: 5c84c3f6cd81617cce48a5c06c2f98784d2c3013
-    head: 13fb4b8c776345255e1deba4cee3836b1b8c755d
+    base: 396f485a88c991cde0407939cdfad9339743a663
+    head: 0ce5368067a449e28bd34df877f5edf6accaff86
     patches:
       - name: messagecache-fallback-system-messages
         source: patch messagecache-fallback-system-messages.patch
@@ -221,8 +221,8 @@ repos:
     path: extensions/CFCachePurge
     url: https://github.com/WikiOasis/CFCachePurge
     branch: main
-    base: a818eb5b938eca05023fde18137b5b520de6f71b
-    head: a818eb5b938eca05023fde18137b5b520de6f71b
+    base: 17201975f5278019e5edc929fd80563233e4e225
+    head: 17201975f5278019e5edc929fd80563233e4e225
   versions/1.46/extensions/CharInsert:
     path: extensions/CharInsert
     url: https://github.com/wikimedia/mediawiki-extensions-CharInsert
@@ -299,8 +299,8 @@ repos:
     path: extensions/Commentbox
     url: https://github.com/wikimedia/mediawiki-extensions-Commentbox
     branch: REL1_46
-    base: 8c77e4e8c8a14e68bf7213594a0c205ffdf0f2d5
-    head: 8c77e4e8c8a14e68bf7213594a0c205ffdf0f2d5
+    base: 141dcb2346f449e3e52da38ce7c5af6b7cd2e26b
+    head: 141dcb2346f449e3e52da38ce7c5af6b7cd2e26b
   versions/1.46/extensions/Comments:
     path: extensions/Comments
     url: https://github.com/wikimedia/mediawiki-extensions-Comments
@@ -449,8 +449,8 @@ repos:
     path: extensions/DiscordNotifications
     url: https://github.com/miraheze/DiscordNotifications
     branch: main
-    base: 465d9054d6ce32cca61b13ac681e15ff7a706927
-    head: 465d9054d6ce32cca61b13ac681e15ff7a706927
+    base: 86bc910898288522e9fc017e8c90a71784db5ccf
+    head: 86bc910898288522e9fc017e8c90a71784db5ccf
   versions/1.46/extensions/DiscussionTools:
     path: extensions/DiscussionTools
     url: https://github.com/wikimedia/mediawiki-extensions-DiscussionTools
@@ -485,8 +485,8 @@ repos:
     path: extensions/DynamicPageList
     url: https://github.com/wikimedia/mediawiki-extensions-intersection
     branch: REL1_46
-    base: 70c70ab6c7c1aa302fb97193d24c60f579940c57
-    head: 70c70ab6c7c1aa302fb97193d24c60f579940c57
+    base: bce2aa54e9123dbcd0b5d69824fc331d344e2425
+    head: bce2aa54e9123dbcd0b5d69824fc331d344e2425
   versions/1.46/extensions/DynamicPageList4:
     path: extensions/DynamicPageList4
     url: https://github.com/Universal-Omega/DynamicPageList4
@@ -545,14 +545,14 @@ repos:
     path: extensions/EmbedVideo
     url: https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo
     branch: master
-    base: 62cf8b7d3acb8425a6f26f65204e50364d2d6f6f
-    head: 62cf8b7d3acb8425a6f26f65204e50364d2d6f6f
+    base: 8759ffb1e2138f3da6c30baa54d1f81e0f6afa63
+    head: 8759ffb1e2138f3da6c30baa54d1f81e0f6afa63
   versions/1.46/extensions/EnhancedUpload:
     path: extensions/EnhancedUpload
     url: https://github.com/wikimedia/mediawiki-extensions-EnhancedUpload
     branch: master
-    base: e98e1b5d2701f3e3045b01beb63e811bcd1d4e50
-    head: e98e1b5d2701f3e3045b01beb63e811bcd1d4e50
+    base: 6d2cfa58ad3e50c8a5004bd592954099eebbca34
+    head: 6d2cfa58ad3e50c8a5004bd592954099eebbca34
   versions/1.46/extensions/EventBus:
     path: extensions/EventBus
     url: https://github.com/wikimedia/mediawiki-extensions-EventBus
@@ -761,8 +761,8 @@ repos:
     path: extensions/ImportDump
     url: https://github.com/miraheze/ImportDump
     branch: main
-    base: 6292054a839c9a76bfee7d7ff65e6a2facefe170
-    head: 6292054a839c9a76bfee7d7ff65e6a2facefe170
+    base: 118de9e6a8fd29116e692a8c91b8082307fc45d7
+    head: 118de9e6a8fd29116e692a8c91b8082307fc45d7
   versions/1.46/extensions/IncidentReporting:
     path: extensions/IncidentReporting
     url: https://github.com/miraheze/IncidentReporting
@@ -923,8 +923,8 @@ repos:
     path: extensions/ManageWiki
     url: https://github.com/miraheze/ManageWiki
     branch: main
-    base: 9f8614646ff2bb57835c2d1792b81a499cab8768
-    head: 9f8614646ff2bb57835c2d1792b81a499cab8768
+    base: c42a889c6324720a8fba0410e99a22cd0d76539a
+    head: c42a889c6324720a8fba0410e99a22cd0d76539a
   versions/1.46/extensions/MassEditRegex:
     path: extensions/MassEditRegex
     url: https://github.com/wikimedia/mediawiki-extensions-MassEditRegex
@@ -941,8 +941,8 @@ repos:
     path: extensions/Math
     url: https://github.com/wikimedia/mediawiki-extensions-Math
     branch: REL1_46
-    base: 6d67847015e9eeaa19ed40180e0f062364326405
-    head: 6d67847015e9eeaa19ed40180e0f062364326405
+    base: bea7b30e91c9c51649ecccab9f30da76127df1e4
+    head: bea7b30e91c9c51649ecccab9f30da76127df1e4
   versions/1.46/extensions/MatomoAnalytics:
     path: extensions/MatomoAnalytics
     url: https://github.com/miraheze/MatomoAnalytics
@@ -977,8 +977,8 @@ repos:
     path: extensions/MirahezeMagic
     url: https://github.com/miraheze/MirahezeMagic
     branch: main
-    base: 1331ba72c9b46fadd6c451f8262a5efccb8f9358
-    head: 1331ba72c9b46fadd6c451f8262a5efccb8f9358
+    base: 981e1acb2205c116e1792366b83faadf45e344c0
+    head: 981e1acb2205c116e1792366b83faadf45e344c0
   versions/1.46/extensions/MobileDetect:
     path: extensions/MobileDetect
     url: https://github.com/wikimedia/mediawiki-extensions-MobileDetect
@@ -1079,14 +1079,14 @@ repos:
     path: extensions/NewestPages
     url: https://github.com/wikimedia/mediawiki-extensions-NewestPages
     branch: REL1_46
-    base: 1859f3374971dfd271b3958d61791b56e69199f5
-    head: 1859f3374971dfd271b3958d61791b56e69199f5
+    base: bf105ec886aa7eeccd27cd8c0eff3ec156dec008
+    head: bf105ec886aa7eeccd27cd8c0eff3ec156dec008
   versions/1.46/extensions/Newsletter:
     path: extensions/Newsletter
     url: https://github.com/wikimedia/mediawiki-extensions-Newsletter
     branch: REL1_46
-    base: 6bd40456b7e864f7d4131a825d66a20a3d82e389
-    head: 6bd40456b7e864f7d4131a825d66a20a3d82e389
+    base: f8e40350f871e2f533274f73c18fb6e99017b665
+    head: f8e40350f871e2f533274f73c18fb6e99017b665
   versions/1.46/extensions/NoTitle:
     path: extensions/NoTitle
     url: https://github.com/wikimedia/mediawiki-extensions-NoTitle
@@ -1097,8 +1097,8 @@ repos:
     path: extensions/Nuke
     url: https://github.com/wikimedia/mediawiki-extensions-Nuke
     branch: REL1_46
-    base: 5110af86a4658bd7b6c012635861e31860580862
-    head: 5110af86a4658bd7b6c012635861e31860580862
+    base: 55bee27f10eea6a7331c3bdaa80b2834d0544987
+    head: 55bee27f10eea6a7331c3bdaa80b2834d0544987
   versions/1.46/extensions/NukeDPL:
     path: extensions/NukeDPL
     url: https://github.com/wikimedia/mediawiki-extensions-NukeDPL
@@ -1109,14 +1109,14 @@ repos:
     path: extensions/OATHAuth
     url: https://github.com/wikimedia/mediawiki-extensions-OATHAuth
     branch: REL1_46
-    base: 699b2a68962dd48b092c65188c8773913db1156f
-    head: 699b2a68962dd48b092c65188c8773913db1156f
+    base: 7f2710a05de8920c569379c8bdad1c7ca672a637
+    head: 7f2710a05de8920c569379c8bdad1c7ca672a637
   versions/1.46/extensions/OAuth:
     path: extensions/OAuth
     url: https://github.com/wikimedia/mediawiki-extensions-OAuth
     branch: REL1_46
-    base: 6939452736e9b8bc5f14f828bfac1af24eda9e96
-    head: 6939452736e9b8bc5f14f828bfac1af24eda9e96
+    base: 54634047b25d3eae09dec3da776779e524dc8049
+    head: 54634047b25d3eae09dec3da776779e524dc8049
   versions/1.46/extensions/OOJSPlus:
     path: extensions/OOJSPlus
     url: https://github.com/wikimedia/mediawiki-extensions-OOJSPlus.git
@@ -1163,8 +1163,8 @@ repos:
     path: extensions/PageForms
     url: https://github.com/wikimedia/mediawiki-extensions-PageForms
     branch: REL1_46
-    base: 031b12971a2bb896f135294777fc590d506020a0
-    head: 031b12971a2bb896f135294777fc590d506020a0
+    base: 52e8c066740949282f8bb9070596dfd99cb011a8
+    head: 52e8c066740949282f8bb9070596dfd99cb011a8
   versions/1.46/extensions/PageImages:
     path: extensions/PageImages
     url: https://github.com/wikimedia/mediawiki-extensions-PageImages
@@ -1199,8 +1199,8 @@ repos:
     path: extensions/PageTriage
     url: https://github.com/wikimedia/mediawiki-extensions-PageTriage
     branch: REL1_46
-    base: 2dacad384aede0208fe6e2d34823396e8a7acfab
-    head: 2dacad384aede0208fe6e2d34823396e8a7acfab
+    base: 9d713e03605db7abc8845a26d367d1ba9d5660ec
+    head: 9d713e03605db7abc8845a26d367d1ba9d5660ec
   versions/1.46/extensions/PagedTiffHandler:
     path: extensions/PagedTiffHandler
     url: https://github.com/wikimedia/mediawiki-extensions-PagedTiffHandler
@@ -1217,8 +1217,8 @@ repos:
     path: extensions/ParserMigration
     url: https://github.com/wikimedia/mediawiki-extensions-ParserMigration
     branch: REL1_46
-    base: 2230bdec109fb6dd6d6d0c2c313e0f1abbb6bde2
-    head: 2230bdec109fb6dd6d6d0c2c313e0f1abbb6bde2
+    base: 54fe21ed3d4a1d7804baff753b8335bec2ad4673
+    head: 54fe21ed3d4a1d7804baff753b8335bec2ad4673
   versions/1.46/extensions/ParserPower:
     path: extensions/ParserPower
     url: https://github.com/wiki-gg-oss/mediawiki-extensions-ParserPower
@@ -1229,8 +1229,8 @@ repos:
     path: extensions/PdfHandler
     url: https://github.com/wikimedia/mediawiki-extensions-PdfHandler
     branch: REL1_46
-    base: 32f051dfb02f51ae97ef7cd2a3391ef6fadc3ec9
-    head: 32f051dfb02f51ae97ef7cd2a3391ef6fadc3ec9
+    base: 943e1610b156bc1674d158fb053fb920200ee0ff
+    head: 943e1610b156bc1674d158fb053fb920200ee0ff
   versions/1.46/extensions/PerPageLanguage:
     path: extensions/PerPageLanguage
     url: https://github.com/wikimedia/mediawiki-extensions-PerPageLanguage
@@ -1271,8 +1271,8 @@ repos:
     path: extensions/PortableInfobox
     url: https://github.com/Universal-Omega/PortableInfobox
     branch: main
-    base: a63e0a542c3f40b62af65eb16e34bd2b056d92bf
-    head: a63e0a542c3f40b62af65eb16e34bd2b056d92bf
+    base: 9ba48642d0cf0e36b5200351194480a1886ab0ef
+    head: 9ba48642d0cf0e36b5200351194480a1886ab0ef
   versions/1.46/extensions/Preloader:
     path: extensions/Preloader
     url: https://github.com/wikimedia/mediawiki-extensions-Preloader
@@ -1463,8 +1463,8 @@ repos:
     path: extensions/SecureLinkFixer
     url: https://github.com/wikimedia/mediawiki-extensions-SecureLinkFixer
     branch: REL1_46
-    base: c98ae321d09f6271faf3f8b2e5af399d5baf3f4e
-    head: c98ae321d09f6271faf3f8b2e5af399d5baf3f4e
+    base: 00ea9325225818f77b43a6783ac2902fdede9584
+    head: 00ea9325225818f77b43a6783ac2902fdede9584
   versions/1.46/extensions/SecurePoll:
     path: extensions/SecurePoll
     url: https://github.com/wikimedia/mediawiki-extensions-SecurePoll
@@ -1499,8 +1499,8 @@ repos:
     path: extensions/SimpleBatchUpload
     url: https://github.com/ProfessionalWiki/SimpleBatchUpload
     branch: master
-    base: 8cb125b955fc27dcd4d18f52a9cdea71589fea31
-    head: 8cb125b955fc27dcd4d18f52a9cdea71589fea31
+    base: 8e85ffaf789298bd229ea31ea9d482c0f17d2066
+    head: 8e85ffaf789298bd229ea31ea9d482c0f17d2066
   versions/1.46/extensions/SimpleBlogPage:
     path: extensions/SimpleBlogPage
     url: https://github.com/wikimedia/mediawiki-extensions-SimpleBlogPage
@@ -1511,8 +1511,8 @@ repos:
     path: extensions/SimpleChanges
     url: https://github.com/wikimedia/mediawiki-extensions-SimpleChanges
     branch: REL1_46
-    base: a4a89caefc37d6af158b47cdbfe53742a2857ddd
-    head: a4a89caefc37d6af158b47cdbfe53742a2857ddd
+    base: f61c8d05890914a72336265156ead56fcc9a4d28
+    head: f61c8d05890914a72336265156ead56fcc9a4d28
   versions/1.46/extensions/SimpleTooltip:
     path: extensions/SimpleTooltip
     url: https://github.com/Universal-Omega/SimpleTooltip
@@ -1523,8 +1523,8 @@ repos:
     path: extensions/SkinPerPage
     url: https://github.com/wikimedia/mediawiki-extensions-SkinPerPage
     branch: REL1_46
-    base: c152f11a9dbd1dc8b32b3644c10ba2cb19de92e5
-    head: c152f11a9dbd1dc8b32b3644c10ba2cb19de92e5
+    base: 000c28a4f66a27a44a837c673940c04228342022
+    head: 000c28a4f66a27a44a837c673940c04228342022
   versions/1.46/extensions/SnapBlocks:
     path: extensions/SnapBlocks
     url: https://github.com/snap-blocks/mw-snapblocks
@@ -1541,20 +1541,20 @@ repos:
     path: extensions/SocialProfile
     url: https://github.com/wikimedia/mediawiki-extensions-SocialProfile
     branch: REL1_46
-    base: 1c38cc6c7a308675bd0b6feb0cb0ce80977054b7
-    head: 1c38cc6c7a308675bd0b6feb0cb0ce80977054b7
+    base: 1e73f60741a18e7ef1338bf8809107a4fec19f1c
+    head: 1e73f60741a18e7ef1338bf8809107a4fec19f1c
   versions/1.46/extensions/SoftRedirector:
     path: extensions/SoftRedirector
     url: https://github.com/wikimedia/mediawiki-extensions-SoftRedirector
     branch: REL1_46
-    base: e10518aaf729451aadce784d22559fc916b96419
-    head: e10518aaf729451aadce784d22559fc916b96419
+    base: 5b4c22bc73935b561dc8f84bb531404025f8229c
+    head: 5b4c22bc73935b561dc8f84bb531404025f8229c
   versions/1.46/extensions/SpamBlacklist:
     path: extensions/SpamBlacklist
     url: https://github.com/wikimedia/mediawiki-extensions-SpamBlacklist
     branch: REL1_46
-    base: 158fe5ed00c3d15a545a638bc6262c33effe6078
-    head: 158fe5ed00c3d15a545a638bc6262c33effe6078
+    base: 9f2480fe245737f853d908071ea6eefd8a051be3
+    head: 9f2480fe245737f853d908071ea6eefd8a051be3
   versions/1.46/extensions/SpeciallyCursed:
     path: extensions/SpeciallyCursed
     url: https://git.average.name/BlankEclair/SpeciallyCursed
@@ -1565,14 +1565,14 @@ repos:
     path: extensions/Spoilers
     url: https://github.com/Telshin/Spoilers
     branch: master
-    base: 25e5a9098c6217336f8caf495f7dd97e643c39bb
-    head: 25e5a9098c6217336f8caf495f7dd97e643c39bb
+    base: f22728cf54318ab9f3e4fc6167112cf94dd7b099
+    head: f22728cf54318ab9f3e4fc6167112cf94dd7b099
   versions/1.46/extensions/Spring:
     path: extensions/Spring
     url: https://github.com/WikiOasis/Spring
     branch: main
-    base: 6badde6cbd9571ff99345de98d6e6335aa8193c2
-    head: 6badde6cbd9571ff99345de98d6e6335aa8193c2
+    base: cd3512f7cfb1fb5c8321d1f2681b8d1cda92cbc5
+    head: cd3512f7cfb1fb5c8321d1f2681b8d1cda92cbc5
   versions/1.46/extensions/StandardDialogs:
     path: extensions/StandardDialogs
     url: https://github.com/wikimedia/mediawiki-extensions-StandardDialogs
@@ -1583,38 +1583,38 @@ repos:
     path: extensions/StopForumSpam
     url: https://github.com/wikimedia/mediawiki-extensions-StopForumSpam
     branch: REL1_46
-    base: 6cea8f3fb9e4c27e6ed71e902b2c540f2b66c346
-    head: 6cea8f3fb9e4c27e6ed71e902b2c540f2b66c346
+    base: ed2f28b3b765109cc03fc50ea456bc94a9b7c565
+    head: ed2f28b3b765109cc03fc50ea456bc94a9b7c565
   versions/1.46/extensions/StructuredNavigation:
     path: extensions/StructuredNavigation
     url: https://github.com/wikimedia/mediawiki-extensions-StructuredNavigation
     branch: REL1_46
-    base: e869fc0990ec20f1ae7ef127c444d0188289c9e1
-    head: e869fc0990ec20f1ae7ef127c444d0188289c9e1
+    base: 4528d650de9a39bedcfbd9ecc3fb937b3ca2902c
+    head: 4528d650de9a39bedcfbd9ecc3fb937b3ca2902c
   versions/1.46/extensions/SubPageList3:
     path: extensions/SubPageList3
     url: https://github.com/wikimedia/mediawiki-extensions-SubPageList3
     branch: REL1_46
-    base: d5cd894c9e603e7fa6cb7e1581216ede0202f6e3
-    head: d5cd894c9e603e7fa6cb7e1581216ede0202f6e3
+    base: b4ef132a553e012a3a5e539e6680e4b155003af6
+    head: b4ef132a553e012a3a5e539e6680e4b155003af6
   versions/1.46/extensions/SubpageFun:
     path: extensions/SubpageFun
     url: https://github.com/wikimedia/mediawiki-extensions-SubpageFun
     branch: REL1_46
-    base: e3cd3e803ca13e389f88f9ccb262c8ac3d4bc23f
-    head: e3cd3e803ca13e389f88f9ccb262c8ac3d4bc23f
+    base: fee02934ed8739ccd7f716ad78a2ca64e0cc8588
+    head: fee02934ed8739ccd7f716ad78a2ca64e0cc8588
   versions/1.46/extensions/SyntaxHighlight_GeSHi:
     path: extensions/SyntaxHighlight_GeSHi
     url: https://github.com/wikimedia/mediawiki-extensions-SyntaxHighlight_GeSHi
     branch: REL1_46
-    base: 403b59eef7eb24685e449e0ebaa2f1523ebddee8
-    head: 403b59eef7eb24685e449e0ebaa2f1523ebddee8
+    base: b91b8fac9510909ec17eaa655b133b9200797d53
+    head: b91b8fac9510909ec17eaa655b133b9200797d53
   versions/1.46/extensions/TabberNeue:
     path: extensions/TabberNeue
     url: https://github.com/StarCitizenTools/mediawiki-extensions-TabberNeue
     branch: main
-    base: 659b4115b53d649cf5a93212ddceee4a744c70ef
-    head: 659b4115b53d649cf5a93212ddceee4a744c70ef
+    base: 3b695fe2015983c625d7f4fd0d03bd2676f44cbd
+    head: 3b695fe2015983c625d7f4fd0d03bd2676f44cbd
   versions/1.46/extensions/TableProgressTracking:
     path: extensions/TableProgressTracking
     url: https://github.com/Telepedia/TableProgressTracking
@@ -1631,20 +1631,20 @@ repos:
     path: extensions/TemplateData
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateData
     branch: REL1_46
-    base: e8cbfd208f95fa4704eca12ee9d0c3c1705c501d
-    head: e8cbfd208f95fa4704eca12ee9d0c3c1705c501d
+    base: a3555bb1c6352ebf0749b63bdc688e6509839706
+    head: a3555bb1c6352ebf0749b63bdc688e6509839706
   versions/1.46/extensions/TemplateSandbox:
     path: extensions/TemplateSandbox
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateSandbox
     branch: REL1_46
-    base: 94955b3c7de5b637a69c05a45c37dd459a0d6000
-    head: 94955b3c7de5b637a69c05a45c37dd459a0d6000
+    base: 0ed8cf1873d6e62f6136e5df07f9c167d496bf4d
+    head: 0ed8cf1873d6e62f6136e5df07f9c167d496bf4d
   versions/1.46/extensions/TemplateStyles:
     path: extensions/TemplateStyles
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateStyles
     branch: REL1_46
-    base: 2a478460e8c36483f64c455579d9f5b8f1d7fbea
-    head: 2a478460e8c36483f64c455579d9f5b8f1d7fbea
+    base: 01ce2c0df976341e0f826825516da97aae964b49
+    head: 01ce2c0df976341e0f826825516da97aae964b49
   versions/1.46/extensions/TemplateStylesExtender:
     path: extensions/TemplateStylesExtender
     url: https://github.com/octfx/mediawiki-extensions-TemplateStylesExtender
@@ -1655,26 +1655,26 @@ repos:
     path: extensions/TemplateWizard
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateWizard
     branch: REL1_46
-    base: 044d39e4c20edcbd11cdc9c2c5facda46eb4a6db
-    head: 044d39e4c20edcbd11cdc9c2c5facda46eb4a6db
+    base: c6a6971ce8d37892aa414ee50822950fbf5b17f4
+    head: c6a6971ce8d37892aa414ee50822950fbf5b17f4
   versions/1.46/extensions/TextExtracts:
     path: extensions/TextExtracts
     url: https://github.com/wikimedia/mediawiki-extensions-TextExtracts
     branch: REL1_46
-    base: 141855423993f281140f9d4841895c34626a3219
-    head: 141855423993f281140f9d4841895c34626a3219
+    base: 070a0bf663f837bab97596afd9085ead62980bb6
+    head: 070a0bf663f837bab97596afd9085ead62980bb6
   versions/1.46/extensions/Thanks:
     path: extensions/Thanks
     url: https://github.com/wikimedia/mediawiki-extensions-Thanks
     branch: REL1_46
-    base: e6cee00f52c45bc38bc680b96d61a76225bd158f
-    head: e6cee00f52c45bc38bc680b96d61a76225bd158f
+    base: 250d8d1a78d5d99aa85eddcc0ca90e96fc4e338f
+    head: 250d8d1a78d5d99aa85eddcc0ca90e96fc4e338f
   versions/1.46/extensions/Theme:
     path: extensions/Theme
     url: https://github.com/wikimedia/mediawiki-extensions-Theme
     branch: REL1_46
-    base: 22bbb442b071419e641903fb48e4610a6f8ea6cb
-    head: 22bbb442b071419e641903fb48e4610a6f8ea6cb
+    base: 29ee0ef0804f0d7c351dfcac4a0bc207a32c28b9
+    head: 29ee0ef0804f0d7c351dfcac4a0bc207a32c28b9
   versions/1.46/extensions/ThemeToggle:
     path: extensions/ThemeToggle
     url: https://github.com/wiki-gg-oss/mediawiki-extensions-ThemeToggle
@@ -1691,20 +1691,20 @@ repos:
     path: extensions/TimeMachine
     url: https://github.com/wikimedia/mediawiki-extensions-TimeMachine
     branch: REL1_46
-    base: c49941c3cabec4b025832352e0518a88b7ea1a43
-    head: c49941c3cabec4b025832352e0518a88b7ea1a43
+    base: c1ef107f60843fc23c2c869247749c7452f19a3c
+    head: c1ef107f60843fc23c2c869247749c7452f19a3c
   versions/1.46/extensions/TimedMediaHandler:
     path: extensions/TimedMediaHandler
     url: https://github.com/wikimedia/mediawiki-extensions-TimedMediaHandler
     branch: REL1_46
-    base: 57d12db12d38e5deee7189295244d1f9da358cdd
-    head: 57d12db12d38e5deee7189295244d1f9da358cdd
+    base: 4ea0e7219b59f5a47992667250d44ee6070c4a71
+    head: 4ea0e7219b59f5a47992667250d44ee6070c4a71
   versions/1.46/extensions/Timeline:
     path: extensions/Timeline
     url: https://github.com/wikimedia/mediawiki-extensions-Timeline
     branch: REL1_46
-    base: d20a0f1858d8a515fc73e63e82fa567b5fd28c15
-    head: d20a0f1858d8a515fc73e63e82fa567b5fd28c15
+    base: 3047873e2a57ba071d56a18e42cebfe879ad4316
+    head: 3047873e2a57ba071d56a18e42cebfe879ad4316
   versions/1.46/extensions/TimezoneConverter:
     path: extensions/TimezoneConverter
     url: https://github.com/samwilson/TimezoneConverter
@@ -1715,44 +1715,44 @@ repos:
     path: extensions/TitleBlacklist
     url: https://github.com/wikimedia/mediawiki-extensions-TitleBlacklist
     branch: REL1_46
-    base: c6585921d6f739cfc04d9c85aa379a87064c6413
-    head: c6585921d6f739cfc04d9c85aa379a87064c6413
+    base: 0903a29e2828aa0310071264aa47995b22e1301f
+    head: 0903a29e2828aa0310071264aa47995b22e1301f
   versions/1.46/extensions/TitleIcon:
     path: extensions/TitleIcon
     url: https://github.com/wikimedia/mediawiki-extensions-TitleIcon
     branch: REL1_46
-    base: e329050dc49219a14a59cc59b3f93a82dec67371
-    head: e329050dc49219a14a59cc59b3f93a82dec67371
+    base: 20645ed430678cb61d30faa292a8c0905cac0af4
+    head: 20645ed430678cb61d30faa292a8c0905cac0af4
   versions/1.46/extensions/TitleKey:
     path: extensions/TitleKey
     url: https://github.com/wikimedia/mediawiki-extensions-TitleKey
     branch: REL1_46
-    base: 3dc1d8bf28b5f7ad549b4aa2b2c0e3a00a2f7288
-    head: 3dc1d8bf28b5f7ad549b4aa2b2c0e3a00a2f7288
+    base: 119907c726fc52b7661bbf3696771605abd8968e
+    head: 119907c726fc52b7661bbf3696771605abd8968e
   versions/1.46/extensions/TocTree:
     path: extensions/TocTree
     url: https://github.com/wikimedia/mediawiki-extensions-TocTree
     branch: REL1_46
-    base: 57003a1324cf602bef2c6b396f8c6162d0860a81
-    head: 57003a1324cf602bef2c6b396f8c6162d0860a81
+    base: 9deff888473a000343995cb25053117493229638
+    head: 9deff888473a000343995cb25053117493229638
   versions/1.46/extensions/TorBlock:
     path: extensions/TorBlock
     url: https://github.com/wikimedia/mediawiki-extensions-TorBlock
     branch: REL1_46
-    base: 716529f51075db07d524097add7195fc8c4e8878
-    head: 716529f51075db07d524097add7195fc8c4e8878
+    base: e466d95c14a9d4feace832284e82f9707ac6ad1d
+    head: e466d95c14a9d4feace832284e82f9707ac6ad1d
   versions/1.46/extensions/Translate:
     path: extensions/Translate
     url: https://github.com/wikimedia/mediawiki-extensions-Translate
     branch: REL1_46
-    base: d706bf76e0db52879ca35501f71040ba41e9c9bb
-    head: d706bf76e0db52879ca35501f71040ba41e9c9bb
+    base: 0c58c208322bdb4db7255de88bb018e83288703b
+    head: 0c58c208322bdb4db7255de88bb018e83288703b
   versions/1.46/extensions/TranslationNotifications:
     path: extensions/TranslationNotifications
     url: https://github.com/wikimedia/mediawiki-extensions-TranslationNotifications
     branch: REL1_46
-    base: 7c31d9f1de0884f09e884a558f2a88123abb18c9
-    head: 7c31d9f1de0884f09e884a558f2a88123abb18c9
+    base: a70b6039dff818bd1f0f521c8c4fd7e0bc7ca025
+    head: a70b6039dff818bd1f0f521c8c4fd7e0bc7ca025
   versions/1.46/extensions/TreeAndMenu:
     path: extensions/TreeAndMenu
     url: https://github.com/debtcompliance/TreeAndMenu
@@ -1763,62 +1763,62 @@ repos:
     path: extensions/TwoColConflict
     url: https://github.com/wikimedia/mediawiki-extensions-TwoColConflict
     branch: REL1_46
-    base: f7bb9fb7112006d2f3b8be8c6786a052944d1187
-    head: f7bb9fb7112006d2f3b8be8c6786a052944d1187
+    base: a07ab24269f39b35a6383781f903b380dbee3f42
+    head: a07ab24269f39b35a6383781f903b380dbee3f42
   versions/1.46/extensions/UniversalLanguageSelector:
     path: extensions/UniversalLanguageSelector
     url: https://github.com/wikimedia/mediawiki-extensions-UniversalLanguageSelector
     branch: REL1_46
-    base: b4e4f1397e0f74182c614506e5ca675f3e47c7bc
-    head: b4e4f1397e0f74182c614506e5ca675f3e47c7bc
+    base: aa85619162417a80847c937e40393a70de24bc03
+    head: aa85619162417a80847c937e40393a70de24bc03
   versions/1.46/extensions/UnlinkedWikibase:
     path: extensions/UnlinkedWikibase
     url: https://github.com/wikimedia/mediawiki-extensions-UnlinkedWikibase
     branch: REL1_46
-    base: 4dd923e95fcc635fca783f1e3ccd28197f55d717
-    head: 4dd923e95fcc635fca783f1e3ccd28197f55d717
+    base: 6dfa46746d8e614a6694b140f98c464391963454
+    head: 6dfa46746d8e614a6694b140f98c464391963454
   versions/1.46/extensions/UnusedRedirects:
     path: extensions/UnusedRedirects
     url: https://github.com/wikimedia/mediawiki-extensions-UnusedRedirects
     branch: REL1_46
-    base: 29a4c7f6eb0f6e262c5062d80d1c708c5d6f8793
-    head: 29a4c7f6eb0f6e262c5062d80d1c708c5d6f8793
+    base: cff84c2b50a50771c0dbfa987721aba32b0d57d6
+    head: cff84c2b50a50771c0dbfa987721aba32b0d57d6
   versions/1.46/extensions/UploadWizard:
     path: extensions/UploadWizard
     url: https://github.com/wikimedia/mediawiki-extensions-UploadWizard
     branch: REL1_46
-    base: 760a7713a58e3c8c6cd86e905238284e0c6ce58c
-    head: 760a7713a58e3c8c6cd86e905238284e0c6ce58c
+    base: ccd55a05c80281f75c6a03fd77c8530a359aca28
+    head: ccd55a05c80281f75c6a03fd77c8530a359aca28
   versions/1.46/extensions/UploadsLink:
     path: extensions/UploadsLink
     url: https://github.com/wikimedia/mediawiki-extensions-UploadsLink
     branch: REL1_46
-    base: 637e9e42311af00dd0ff7efb0703198e25f7c8ac
-    head: 637e9e42311af00dd0ff7efb0703198e25f7c8ac
+    base: a34e7298be420abb85c4bcb3ff23a041016ef04c
+    head: a34e7298be420abb85c4bcb3ff23a041016ef04c
   versions/1.46/extensions/UrlGetParameters:
     path: extensions/UrlGetParameters
     url: https://github.com/wikimedia/mediawiki-extensions-UrlGetParameters
     branch: REL1_46
-    base: 849b67e56871fdd5bc6a2a5ed15fa8b6e7b8896b
-    head: 849b67e56871fdd5bc6a2a5ed15fa8b6e7b8896b
+    base: 11beed74712870d07d01e443530547115530df32
+    head: 11beed74712870d07d01e443530547115530df32
   versions/1.46/extensions/UrlShortener:
     path: extensions/UrlShortener
     url: https://github.com/wikimedia/mediawiki-extensions-UrlShortener
     branch: REL1_46
-    base: 592935633a2f664c74cd8817f7bb35612364e9e6
-    head: 592935633a2f664c74cd8817f7bb35612364e9e6
+    base: dbd8563a7fde020af7358a60043542d0ea688e43
+    head: dbd8563a7fde020af7358a60043542d0ea688e43
   versions/1.46/extensions/UserFunctions:
     path: extensions/UserFunctions
     url: https://github.com/wikimedia/mediawiki-extensions-UserFunctions
     branch: REL1_46
-    base: 6ed7145fc40801066caf99f07b21757862fea1c3
-    head: 6ed7145fc40801066caf99f07b21757862fea1c3
+    base: 785b847a041e6d61f4acc3635ec006bd88ec6d9f
+    head: 785b847a041e6d61f4acc3635ec006bd88ec6d9f
   versions/1.46/extensions/UserPageEditProtection:
     path: extensions/UserPageEditProtection
     url: https://github.com/wikimedia/mediawiki-extensions-UserPageEditProtection
     branch: REL1_46
-    base: 91836dc488b2f41185dd182dfaa9ccaae23726dc
-    head: 91836dc488b2f41185dd182dfaa9ccaae23726dc
+    base: b5eb7c5b63b882bde43d926583ea386c161c06a0
+    head: b5eb7c5b63b882bde43d926583ea386c161c06a0
   versions/1.46/extensions/UserProfileV2:
     path: extensions/UserProfileV2
     url: https://gitlab.com/telepedia/extensions/userprofilev2
@@ -1829,8 +1829,8 @@ repos:
     path: extensions/VEForAll
     url: https://github.com/wikimedia/mediawiki-extensions-VEForAll
     branch: REL1_46
-    base: d90a6c1ce3bf7b9b722f2975beaba820d6e88315
-    head: d90a6c1ce3bf7b9b722f2975beaba820d6e88315
+    base: 92d8f12f3a597a293007af2655e36c62a05683a3
+    head: 92d8f12f3a597a293007af2655e36c62a05683a3
   versions/1.46/extensions/Variables:
     path: extensions/Variables
     url: https://github.com/wikimedia/mediawiki-extensions-Variables
@@ -1847,68 +1847,68 @@ repos:
     path: extensions/Video
     url: https://github.com/wikimedia/mediawiki-extensions-Video
     branch: REL1_46
-    base: adb207799777d59ec5ae2a7454d1f48ed71c03bf
-    head: adb207799777d59ec5ae2a7454d1f48ed71c03bf
+    base: 4f0768e853022574ec2b0d375f95c6af28291baf
+    head: 4f0768e853022574ec2b0d375f95c6af28291baf
   versions/1.46/extensions/VisualEditor:
     path: extensions/VisualEditor
     url: https://github.com/wikimedia/mediawiki-extensions-VisualEditor
     branch: REL1_46
-    base: 52e08b4b46fb655b826ef55b2310b463074bf0a7
-    head: 52e08b4b46fb655b826ef55b2310b463074bf0a7
+    base: 8c6e0b0963cfb751f82e6d4a0a10c31b3526a084
+    head: 8c6e0b0963cfb751f82e6d4a0a10c31b3526a084
   versions/1.46/extensions/VoteNY:
     path: extensions/VoteNY
     url: https://github.com/wikimedia/mediawiki-extensions-VoteNY
     branch: REL1_46
-    base: 0fcffacc8c8af8f31b771bd3e7b59a7e8ffa23e0
-    head: 0fcffacc8c8af8f31b771bd3e7b59a7e8ffa23e0
+    base: f4b985f6dceb5957f485bb294f87bab1b1f54013
+    head: f4b985f6dceb5957f485bb294f87bab1b1f54013
   versions/1.46/extensions/WebChat:
     path: extensions/WebChat
     url: https://github.com/wikimedia/mediawiki-extensions-WebChat.git
     branch: REL1_46
-    base: 5d84f916f4204f5495b67275e265bf4677d86937
-    head: 5d84f916f4204f5495b67275e265bf4677d86937
+    base: 9b08f70f6b81fefeb68e699461d66ab3b6b86763
+    head: 9b08f70f6b81fefeb68e699461d66ab3b6b86763
   versions/1.46/extensions/WikiCategoryTagCloud:
     path: extensions/WikiCategoryTagCloud
     url: https://github.com/wikimedia/mediawiki-extensions-WikiCategoryTagCloud
     branch: REL1_46
-    base: 2f8a622217acf434ca591e1ef70a40e4b10550ab
-    head: 2f8a622217acf434ca591e1ef70a40e4b10550ab
+    base: b045584dd81b6fdcd3ef5f65bf9fa46f94d77482
+    head: b045584dd81b6fdcd3ef5f65bf9fa46f94d77482
   versions/1.46/extensions/WikiDiscover:
     path: extensions/WikiDiscover
     url: https://github.com/miraheze/WikiDiscover
     branch: main
-    base: 31d26fdc77e86defba9c300562f0d5b284819868
-    head: 31d26fdc77e86defba9c300562f0d5b284819868
+    base: 33d2788e33fc69dd3b6b1e62314a41e56b0663cf
+    head: 33d2788e33fc69dd3b6b1e62314a41e56b0663cf
   versions/1.46/extensions/WikiEditor:
     path: extensions/WikiEditor
     url: https://github.com/wikimedia/mediawiki-extensions-WikiEditor
     branch: REL1_46
-    base: 6a171849b1515c38770dfcaab0b6307c425b7c33
-    head: 6a171849b1515c38770dfcaab0b6307c425b7c33
+    base: 8b22907600b23af33f047e0fa22b58f184143f49
+    head: 8b22907600b23af33f047e0fa22b58f184143f49
   versions/1.46/extensions/WikiForum:
     path: extensions/WikiForum
     url: https://github.com/wikimedia/mediawiki-extensions-WikiForum
     branch: REL1_46
-    base: a598c95a08e0d1759d3a11f0591773d21241cde3
-    head: a598c95a08e0d1759d3a11f0591773d21241cde3
+    base: 60f1b1831f32e5ededd3adf01005e6abf4bd70a6
+    head: 60f1b1831f32e5ededd3adf01005e6abf4bd70a6
   versions/1.46/extensions/WikiLove:
     path: extensions/WikiLove
     url: https://github.com/wikimedia/mediawiki-extensions-WikiLove
     branch: REL1_46
-    base: c8b2d5c4ab0216436fa0cdd1990323eb3ff0d7c7
-    head: c8b2d5c4ab0216436fa0cdd1990323eb3ff0d7c7
+    base: be6dc9bfbb134203149ace27f7c33302bf910173
+    head: be6dc9bfbb134203149ace27f7c33302bf910173
   versions/1.46/extensions/WikiSEO:
     path: extensions/WikiSEO
     url: https://github.com/wikimedia/mediawiki-extensions-WikiSEO
     branch: REL1_46
-    base: a9fe0f4b7a68521b27db6e1d0a56334890630c3d
-    head: a9fe0f4b7a68521b27db6e1d0a56334890630c3d
+    base: 33e05dd9ab6dd1fb189c0b9ffbdfab7bb48b80a5
+    head: 33e05dd9ab6dd1fb189c0b9ffbdfab7bb48b80a5
   versions/1.46/extensions/WikiTextLoggedInOut:
     path: extensions/WikiTextLoggedInOut
     url: https://github.com/wikimedia/mediawiki-extensions-WikiTextLoggedInOut
     branch: REL1_46
-    base: 96602bf239ee075659cca55b1f4d3a9b53779186
-    head: 96602bf239ee075659cca55b1f4d3a9b53779186
+    base: 92c48713fc25cc4e7c2a99fa26d5ee31e3059cbd
+    head: 92c48713fc25cc4e7c2a99fa26d5ee31e3059cbd
   versions/1.46/extensions/Wikibase:
     path: extensions/Wikibase
     url: https://github.com/wikimedia/Wikibase
@@ -1919,8 +1919,8 @@ repos:
     path: extensions/WikibaseCirrusSearch
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseCirrusSearch
     branch: REL1_46
-    base: c0e9eec7ebce110077fb7e492095b4ee85e58f8b
-    head: c0e9eec7ebce110077fb7e492095b4ee85e58f8b
+    base: f260c1408dd3494036bf8998e60ca01e0ae22f3b
+    head: f260c1408dd3494036bf8998e60ca01e0ae22f3b
   versions/1.46/extensions/WikibaseEdtf:
     path: extensions/WikibaseEdtf
     url: https://github.com/ProfessionalWiki/WikibaseEdtf
@@ -1931,14 +1931,14 @@ repos:
     path: extensions/WikibaseLexeme
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseLexeme
     branch: REL1_46
-    base: 3fd818fe7e6affb1f5a3e345e41acd91769fb75b
-    head: 3fd818fe7e6affb1f5a3e345e41acd91769fb75b
+    base: de2525bfbca517adcb2cba2164b992ab0c3ae705
+    head: de2525bfbca517adcb2cba2164b992ab0c3ae705
   versions/1.46/extensions/WikibaseLexemeCirrusSearch:
     path: extensions/WikibaseLexemeCirrusSearch
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseLexemeCirrusSearch
     branch: REL1_46
-    base: 43736baa9e212d2afc5f45695456a71bcc70f94b
-    head: 43736baa9e212d2afc5f45695456a71bcc70f94b
+    base: 043db6518500756217df16e8178332693d560f88
+    head: 043db6518500756217df16e8178332693d560f88
   versions/1.46/extensions/WikibaseLocalMedia:
     path: extensions/WikibaseLocalMedia
     url: https://github.com/ProfessionalWiki/WikibaseLocalMedia
@@ -1949,32 +1949,32 @@ repos:
     path: extensions/WikibaseMediaInfo
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseMediaInfo
     branch: REL1_46
-    base: b7ab114a4736c1d893b44d6aab785c42c5c76dc3
-    head: b7ab114a4736c1d893b44d6aab785c42c5c76dc3
+    base: 7bb0afdb62b0fd7ec0f0bda9c8a7f72118f753a1
+    head: 7bb0afdb62b0fd7ec0f0bda9c8a7f72118f753a1
   versions/1.46/extensions/WikibaseQualityConstraints:
     path: extensions/WikibaseQualityConstraints
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseQualityConstraints
     branch: REL1_46
-    base: e5335660358c89ef084c8dffbe4e795910a55df3
-    head: e5335660358c89ef084c8dffbe4e795910a55df3
+    base: 8acdd465bd3abc93fe7948e3033d721284c0752f
+    head: 8acdd465bd3abc93fe7948e3033d721284c0752f
   versions/1.46/extensions/WikidataPageBanner:
     path: extensions/WikidataPageBanner
     url: https://github.com/wikimedia/mediawiki-extensions-WikidataPageBanner
     branch: REL1_46
-    base: e2d8b86f0e93d4096e66f18fd797bce46374e224
-    head: e2d8b86f0e93d4096e66f18fd797bce46374e224
+    base: 2c2a50d5e7dc7e1084cab0f9f5000502b464d83a
+    head: 2c2a50d5e7dc7e1084cab0f9f5000502b464d83a
   versions/1.46/extensions/WikimediaEvents:
     path: extensions/WikimediaEvents
     url: https://github.com/wikimedia/mediawiki-extensions-WikimediaEvents
     branch: REL1_46
-    base: de60b9fa6c0952ec69771258c9641fb9cc1ec8c1
-    head: de60b9fa6c0952ec69771258c9641fb9cc1ec8c1
+    base: 53bbf46bf5c6bc8004d311a8b451e4fe1dc3a617
+    head: 53bbf46bf5c6bc8004d311a8b451e4fe1dc3a617
   versions/1.46/extensions/WikimediaIncubator:
     path: extensions/WikimediaIncubator
     url: https://github.com/wikimedia/mediawiki-extensions-WikimediaIncubator
     branch: REL1_46
-    base: 798b67f9171d092c64a151d542895163dd91e305
-    head: 798b67f9171d092c64a151d542895163dd91e305
+    base: 5288af752ac35b26dbe92affe16b6ebdde5f2ad6
+    head: 5288af752ac35b26dbe92affe16b6ebdde5f2ad6
   versions/1.46/extensions/WikiOasisMagic:
     path: extensions/WikiOasisMagic
     url: https://github.com/WikiOasis/WikiOasisMagic
@@ -1991,8 +1991,8 @@ repos:
     path: extensions/cldr
     url: https://github.com/wikimedia/mediawiki-extensions-cldr
     branch: REL1_46
-    base: db24690ec0c55a85a7b056392faaf2e2e3b88d04
-    head: db24690ec0c55a85a7b056392faaf2e2e3b88d04
+    base: 037fe9d70adee7be16197e6ae73d171809db4806
+    head: 037fe9d70adee7be16197e6ae73d171809db4806
   versions/1.46/extensions/mw-ScratchBlocks4:
     path: extensions/mw-ScratchBlocks4
     url: https://github.com/InternationalScratchWiki/mw-ScratchBlocks4
@@ -2003,8 +2003,8 @@ repos:
     path: extensions/wikihiero
     url: https://github.com/wikimedia/mediawiki-extensions-wikihiero
     branch: REL1_46
-    base: a4867a3cd7ab695d3be94e787db5f394a757325a
-    head: a4867a3cd7ab695d3be94e787db5f394a757325a
+    base: 9bf5170a4917b6ede3cad824d72d1d2ed102e831
+    head: 9bf5170a4917b6ede3cad824d72d1d2ed102e831
   versions/1.46/extensions/Yappin:
     path: extensions/Yappin
     url: https://github.com/lihaohong6/Yappin
@@ -2021,44 +2021,44 @@ repos:
     path: skins/apex
     url: https://github.com/wikimedia/mediawiki-skins-apex
     branch: REL1_46
-    base: b65e92927f5e122fde925242c35b349f20b5c3a4
-    head: b65e92927f5e122fde925242c35b349f20b5c3a4
+    base: 671dbc43daf5bf65b119b820f36c4d7a2747541b
+    head: 671dbc43daf5bf65b119b820f36c4d7a2747541b
   versions/1.46/skins/BlueSky:
     path: skins/BlueSky
     url: https://github.com/wikimedia/mediawiki-skins-BlueSky
     branch: REL1_46
-    base: d3f22cefbad660a44aead412031ac7d52af85c62
-    head: d3f22cefbad660a44aead412031ac7d52af85c62
+    base: b22e8f61e8233d1f5be5fc97c1aedb7ee565906e
+    head: b22e8f61e8233d1f5be5fc97c1aedb7ee565906e
   versions/1.46/skins/Citizen:
     path: skins/Citizen
     url: https://github.com/StarCitizenTools/mediawiki-skins-Citizen
     branch: main
-    base: 765d6a50f98111fe9d1aab9fdb51d3de6d1ba11e
-    head: 765d6a50f98111fe9d1aab9fdb51d3de6d1ba11e
+    base: 19c0fb489390cb26bee23c50b4f06687467fa032
+    head: 19c0fb489390cb26bee23c50b4f06687467fa032
   versions/1.46/skins/CologneBlue:
     path: skins/CologneBlue
     url: https://github.com/wikimedia/mediawiki-skins-CologneBlue
     branch: REL1_46
-    base: 75bd9b8cc89317826295bd32571f72e8184a47bf
-    head: 75bd9b8cc89317826295bd32571f72e8184a47bf
+    base: d053b2931e18f81f8c147bf8e88ca37b468e1683
+    head: d053b2931e18f81f8c147bf8e88ca37b468e1683
   versions/1.46/skins/Cosmos:
     path: skins/Cosmos
     url: https://github.com/wikimedia/mediawiki-skins-Cosmos
     branch: REL1_46
-    base: 31e82ef4e4625020f82a5e1b583b988149b24c96
-    head: 31e82ef4e4625020f82a5e1b583b988149b24c96
+    base: bcc5043a53af28499e0448ef2cf41c5c2bc5dc4b
+    head: bcc5043a53af28499e0448ef2cf41c5c2bc5dc4b
   versions/1.46/skins/DuskToDawn:
     path: skins/DuskToDawn
     url: https://github.com/wikimedia/mediawiki-skins-DuskToDawn
     branch: REL1_46
-    base: 575e147f143d59d404e82e3469cd3eb9319f811c
-    head: 575e147f143d59d404e82e3469cd3eb9319f811c
+    base: 56de386533124bcb4085310d2772025a0583fe6c
+    head: 56de386533124bcb4085310d2772025a0583fe6c
   versions/1.46/skins/erudite:
     path: skins/erudite
     url: https://github.com/wikimedia/mediawiki-skins-erudite
     branch: REL1_46
-    base: 34db8cf43f5a56d8a3c879dc43ce3a172f97d501
-    head: 34db8cf43f5a56d8a3c879dc43ce3a172f97d501
+    base: d2f122938b616bf9a6b3b4e7f8f584fd302ad9cb
+    head: d2f122938b616bf9a6b3b4e7f8f584fd302ad9cb
   versions/1.46/skins/Evelution:
     path: skins/Evelution
     url: https://github.com/AWikia/SkinEvelution
@@ -2069,38 +2069,38 @@ repos:
     path: skins/Femiwiki
     url: https://github.com/femiwiki/FemiwikiSkin
     branch: main
-    base: 2c484023472bf30bdfe66869a3014a3e5479e3aa
-    head: 2c484023472bf30bdfe66869a3014a3e5479e3aa
+    base: fa4c2e36024dd02f57275fc2e1493dd5be84f558
+    head: fa4c2e36024dd02f57275fc2e1493dd5be84f558
   versions/1.46/skins/Foreground:
     path: skins/Foreground
     url: https://github.com/wikimedia/mediawiki-skins-Foreground
     branch: REL1_46
-    base: e420b00e5c8e0502eae7fd1d50e6e6a6638d3177
-    head: e420b00e5c8e0502eae7fd1d50e6e6a6638d3177
+    base: 7bc7556137bd9c39c287eab766dbc886a5933b4a
+    head: 7bc7556137bd9c39c287eab766dbc886a5933b4a
   versions/1.46/skins/Gamepress:
     path: skins/Gamepress
     url: https://github.com/wikimedia/mediawiki-skins-Gamepress
     branch: REL1_46
-    base: baef68760cde12d6a17997ef4a32214e5bcb1ede
-    head: baef68760cde12d6a17997ef4a32214e5bcb1ede
+    base: f16cef8c435e17ac0e3f637acc85ae7fe9be7e4b
+    head: f16cef8c435e17ac0e3f637acc85ae7fe9be7e4b
   versions/1.46/skins/HasSomeColours:
     path: skins/HasSomeColours
     url: https://github.com/wikimedia/mediawiki-skins-HasSomeColours
     branch: REL1_46
-    base: 7afcfc5ddf01a363b4ea897ff39141e6e7b784f0
-    head: 7afcfc5ddf01a363b4ea897ff39141e6e7b784f0
+    base: 6fa35e83de19e5507cf364995a305d1083cdb6b8
+    head: 6fa35e83de19e5507cf364995a305d1083cdb6b8
   versions/1.46/skins/Lakeus:
     path: skins/Lakeus
     url: https://github.com/lakejason0/mediawiki-skins-Lakeus
     branch: master
-    base: 87281746e1ab5c5d85f041ddeaa16914982d9bde
-    head: 87281746e1ab5c5d85f041ddeaa16914982d9bde
+    base: 1cd3856ee80074a60240619ade56d1edbe7776fa
+    head: 1cd3856ee80074a60240619ade56d1edbe7776fa
   versions/1.46/skins/Mask:
     path: skins/Mask
     url: https://github.com/wikimedia/mediawiki-skins-Mask
     branch: REL1_46
-    base: bdc89b9599e6bbfaa641f099d916e38cb5654309
-    head: bdc89b9599e6bbfaa641f099d916e38cb5654309
+    base: 612a3c6f20729268174f209e97c3bcb9c1594b46
+    head: 612a3c6f20729268174f209e97c3bcb9c1594b46
   versions/1.46/skins/Medik:
     path: skins/Medik
     url: https://github.com/wikiskripta/Medik
@@ -2111,26 +2111,26 @@ repos:
     path: skins/Metrolook
     url: https://github.com/wikimedia/mediawiki-skins-Metrolook
     branch: REL1_46
-    base: c564f7857ca7380399bcbfb08617c716276beb7e
-    head: c564f7857ca7380399bcbfb08617c716276beb7e
+    base: 86aed856a33e6236a4dd9066d14d82794e86e4f5
+    head: 86aed856a33e6236a4dd9066d14d82794e86e4f5
   versions/1.46/skins/MinervaNeue:
     path: skins/MinervaNeue
     url: https://github.com/wikimedia/mediawiki-skins-MinervaNeue
     branch: REL1_46
-    base: bbf7069fa65495f000dc216460763cbe0efc9022
-    head: bbf7069fa65495f000dc216460763cbe0efc9022
+    base: c174171a8179a7efd840fa1b4f297c58b3590065
+    head: c174171a8179a7efd840fa1b4f297c58b3590065
   versions/1.46/skins/Mirage:
     path: skins/Mirage
     url: https://github.com/wikimedia/mediawiki-skins-Mirage
     branch: REL1_46
-    base: cb2aad842d5d08dd56601b9a457cdf4c5046b502
-    head: cb2aad842d5d08dd56601b9a457cdf4c5046b502
+    base: 0b5212cb4875942585c91c0dee433b0cbae43e87
+    head: 0b5212cb4875942585c91c0dee433b0cbae43e87
   versions/1.46/skins/Modern:
     path: skins/Modern
     url: https://github.com/wikimedia/mediawiki-skins-Modern
     branch: REL1_46
-    base: df919894f55be0077a95dc908154f8bfaad5c349
-    head: df919894f55be0077a95dc908154f8bfaad5c349
+    base: 6523e31a064f278d391752501520b8b980cb1932
+    head: 6523e31a064f278d391752501520b8b980cb1932
   versions/1.46/skins/Monaco:
     path: skins/Monaco
     url: https://github.com/wikimedia/mediawiki-skins-Monaco
@@ -2141,32 +2141,32 @@ repos:
     path: skins/MonoBook
     url: https://github.com/wikimedia/mediawiki-skins-MonoBook
     branch: REL1_46
-    base: d1403750b44033baaf07f1c81c1821f525b96eb0
-    head: d1403750b44033baaf07f1c81c1821f525b96eb0
+    base: e4c5532cc8c4a5d28ce1e034f4acf8d3cb49e69c
+    head: e4c5532cc8c4a5d28ce1e034f4acf8d3cb49e69c
   versions/1.46/skins/Nimbus:
     path: skins/Nimbus
     url: https://github.com/wikimedia/mediawiki-skins-Nimbus
     branch: REL1_46
-    base: fe978afdd1de979653892975ffbabb54b11bedf5
-    head: fe978afdd1de979653892975ffbabb54b11bedf5
+    base: 5c7aa5b93cf694d32a10d19a0477fdd272de53d6
+    head: 5c7aa5b93cf694d32a10d19a0477fdd272de53d6
   versions/1.46/skins/Nostalgia:
     path: skins/Nostalgia
     url: https://github.com/wikimedia/mediawiki-skins-Nostalgia
     branch: REL1_46
-    base: fb74b116201a209ca7389a6e17e472a6d5ec2abc
-    head: fb74b116201a209ca7389a6e17e472a6d5ec2abc
+    base: 62390d26847226686c590a765ff8204715c36473
+    head: 62390d26847226686c590a765ff8204715c36473
   versions/1.46/skins/Pivot:
     path: skins/Pivot
     url: https://github.com/wikimedia/mediawiki-skins-Pivot
     branch: REL1_46
-    base: bb3fb21bab5041be25bcfedf9a4f01debf4761a9
-    head: bb3fb21bab5041be25bcfedf9a4f01debf4761a9
+    base: 2a77b99bf2e9e17bcdd4b20a5de76449f2d2aa54
+    head: 2a77b99bf2e9e17bcdd4b20a5de76449f2d2aa54
   versions/1.46/skins/Refreshed:
     path: skins/Refreshed
     url: https://github.com/wikimedia/mediawiki-skins-Refreshed
     branch: REL1_46
-    base: a1866d807bced386aeaec782f889da5d30cd54c2
-    head: a1866d807bced386aeaec782f889da5d30cd54c2
+    base: 663a969ccbdce1b7f18c5e8188bfab28fff0befb
+    head: 663a969ccbdce1b7f18c5e8188bfab28fff0befb
   versions/1.46/skins/snapwikiskin:
     path: skins/snapwikiskin
     url: https://github.com/snapwiki/snapwikiskin
@@ -2177,20 +2177,20 @@ repos:
     path: skins/Splash
     url: https://github.com/wikimedia/mediawiki-skins-Splash
     branch: REL1_46
-    base: 71a35e37626a3df149fba5d07ee60fcaadaef985
-    head: 71a35e37626a3df149fba5d07ee60fcaadaef985
+    base: 8c61acdee3955ea1e01d6aebe87d6ebed7f34ad6
+    head: 8c61acdee3955ea1e01d6aebe87d6ebed7f34ad6
   versions/1.46/skins/Timeless:
     path: skins/Timeless
     url: https://github.com/wikimedia/mediawiki-skins-Timeless
     branch: REL1_46
-    base: 26acbe7a3f92144b359b1f5fccb7490aeca5d7ed
-    head: 26acbe7a3f92144b359b1f5fccb7490aeca5d7ed
+    base: 48bc4a31bf7207dad24fcbd4879a99e89015ca26
+    head: 48bc4a31bf7207dad24fcbd4879a99e89015ca26
   versions/1.46/skins/Truglass:
     path: skins/Truglass
     url: https://github.com/wikimedia/mediawiki-skins-Truglass
     branch: REL1_46
-    base: 5e844389fe38246ee438d6f6978a60d306c09fae
-    head: 5e844389fe38246ee438d6f6978a60d306c09fae
+    base: 0f67367436445090c47cce0d0ee6e7c2358112d4
+    head: 0f67367436445090c47cce0d0ee6e7c2358112d4
   versions/1.46/skins/Tweeki:
     path: skins/Tweeki
     url: https://github.com/thaider/Tweeki
@@ -2201,8 +2201,8 @@ repos:
     path: skins/Vector
     url: https://github.com/wikimedia/mediawiki-skins-Vector
     branch: REL1_46
-    base: dd2964339c2d5dba07dbf146f7c75113de284d92
-    head: dd2964339c2d5dba07dbf146f7c75113de284d92
+    base: 8fd36a850f2b030bbf011d5fd2f0b571d12d51e5
+    head: 8fd36a850f2b030bbf011d5fd2f0b571d12d51e5
   versions/1.46/skins/WMAU:
     path: skins/WMAU
     url: https://github.com/wikimedia/mediawiki-skins-WMAU
@@ -2213,8 +2213,8 @@ repos:
     path: .
     url: https://gerrit.wikimedia.org/r/mediawiki/core.git
     branch: REL1_47
-    base: b43019f524ab5c7645d268606425a8ebc8b54a1d
-    head: 600476633fd2e6652e106a57691920af994f425b
+    base: 85a60db1bcd11c3646a73676716679dc64742520
+    head: b5518557849af6ba87404e5c6b415af06fdae5a8
     patches:
       - name: messagecache-fallback-system-messages
         source: patch messagecache-fallback-system-messages.patch
@@ -2373,14 +2373,14 @@ repos:
     path: extensions/CategoryExplorer
     url: https://github.com/wikimedia/mediawiki-extensions-CategoryExplorer
     branch: REL1_47
-    base: a52c74501d36db60d79e8090446b2ea29830008c
-    head: a52c74501d36db60d79e8090446b2ea29830008c
+    base: 1abd510aa9e17401f9cdb3f15ebdc53e8c40f828
+    head: 1abd510aa9e17401f9cdb3f15ebdc53e8c40f828
   versions/1.47/extensions/CategorySortHeaders:
     path: extensions/CategorySortHeaders
     url: https://github.com/wikimedia/mediawiki-extensions-CategorySortHeaders
     branch: REL1_47
-    base: 6d6a867220b91b84a3f5e272f6b5ae44d0ef4abe
-    head: 6d6a867220b91b84a3f5e272f6b5ae44d0ef4abe
+    base: 343f0265690a1ac6d97b00680cd883f0070abbb6
+    head: 343f0265690a1ac6d97b00680cd883f0070abbb6
   versions/1.47/extensions/CategoryTests:
     path: extensions/CategoryTests
     url: https://github.com/wikimedia/mediawiki-extensions-CategoryTests
@@ -2409,8 +2409,8 @@ repos:
     path: extensions/CFCachePurge
     url: https://github.com/WikiOasis/CFCachePurge
     branch: main
-    base: a818eb5b938eca05023fde18137b5b520de6f71b
-    head: a818eb5b938eca05023fde18137b5b520de6f71b
+    base: 17201975f5278019e5edc929fd80563233e4e225
+    head: 17201975f5278019e5edc929fd80563233e4e225
   versions/1.47/extensions/CharInsert:
     path: extensions/CharInsert
     url: https://github.com/wikimedia/mediawiki-extensions-CharInsert
@@ -2481,14 +2481,14 @@ repos:
     path: extensions/CommentStreams
     url: https://github.com/wikimedia/mediawiki-extensions-CommentStreams
     branch: REL1_47
-    base: df08fe80c0e38b14e91cda2349927e49002efe8c
-    head: df08fe80c0e38b14e91cda2349927e49002efe8c
+    base: e39ae01f41048af0efee4ecb1ab8973f39b20ba3
+    head: e39ae01f41048af0efee4ecb1ab8973f39b20ba3
   versions/1.47/extensions/Commentbox:
     path: extensions/Commentbox
     url: https://github.com/wikimedia/mediawiki-extensions-Commentbox
     branch: REL1_47
-    base: 8206f29aa3c3d2d0b375585e7073a0f2af3e6d7e
-    head: 8206f29aa3c3d2d0b375585e7073a0f2af3e6d7e
+    base: 7bdcc4c9c0ed23eaaa5717c7533b9cfdda285493
+    head: 7bdcc4c9c0ed23eaaa5717c7533b9cfdda285493
   versions/1.47/extensions/Comments:
     path: extensions/Comments
     url: https://github.com/wikimedia/mediawiki-extensions-Comments
@@ -2505,8 +2505,8 @@ repos:
     path: extensions/ConfirmEdit
     url: https://github.com/wikimedia/mediawiki-extensions-ConfirmEdit
     branch: REL1_47
-    base: 0501ddd64f46ae650eaaf73bd9811808675ccb81
-    head: 0501ddd64f46ae650eaaf73bd9811808675ccb81
+    base: 36a975d440ee00e724ff276fc36de1b2c6001d23
+    head: 36a975d440ee00e724ff276fc36de1b2c6001d23
   versions/1.47/extensions/ContactPage:
     path: extensions/ContactPage
     url: https://github.com/wikimedia/mediawiki-extensions-ContactPage
@@ -2637,14 +2637,14 @@ repos:
     path: extensions/DiscordNotifications
     url: https://github.com/miraheze/DiscordNotifications
     branch: main
-    base: 465d9054d6ce32cca61b13ac681e15ff7a706927
-    head: 465d9054d6ce32cca61b13ac681e15ff7a706927
+    base: 86bc910898288522e9fc017e8c90a71784db5ccf
+    head: 86bc910898288522e9fc017e8c90a71784db5ccf
   versions/1.47/extensions/DiscussionTools:
     path: extensions/DiscussionTools
     url: https://github.com/wikimedia/mediawiki-extensions-DiscussionTools
     branch: REL1_47
-    base: 9775f72e29075b01fd99aa532fd71e162d4dcec7
-    head: 9775f72e29075b01fd99aa532fd71e162d4dcec7
+    base: 7cd1bf1fc9fb17ba081567dbf73eb00b253a99c7
+    head: 7cd1bf1fc9fb17ba081567dbf73eb00b253a99c7
   versions/1.47/extensions/DismissableSiteNotice:
     path: extensions/DismissableSiteNotice
     url: https://github.com/wikimedia/mediawiki-extensions-DismissableSiteNotice
@@ -2655,8 +2655,8 @@ repos:
     path: extensions/DisplayTitle
     url: https://github.com/wikimedia/mediawiki-extensions-DisplayTitle
     branch: REL1_47
-    base: 09239554cd77c43b080b49ad6769f14a716ed9bc
-    head: 09239554cd77c43b080b49ad6769f14a716ed9bc
+    base: e58c61cc4b71fc4f014a5445d15e7e9d86d1f9c7
+    head: e58c61cc4b71fc4f014a5445d15e7e9d86d1f9c7
   versions/1.47/extensions/Drafts:
     path: extensions/Drafts
     url: https://github.com/wikimedia/mediawiki-extensions-Drafts
@@ -2673,8 +2673,8 @@ repos:
     path: extensions/DynamicPageList
     url: https://github.com/wikimedia/mediawiki-extensions-intersection
     branch: REL1_47
-    base: 81577cd1740e86d29e7a1d5a7aac4ee8d4e11bb9
-    head: 81577cd1740e86d29e7a1d5a7aac4ee8d4e11bb9
+    base: 3642a8d2b539036e26e6de5478580c57e3488e47
+    head: 3642a8d2b539036e26e6de5478580c57e3488e47
   versions/1.47/extensions/DynamicPageList4:
     path: extensions/DynamicPageList4
     url: https://github.com/Universal-Omega/DynamicPageList4
@@ -2733,14 +2733,14 @@ repos:
     path: extensions/EmbedVideo
     url: https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo
     branch: master
-    base: 62cf8b7d3acb8425a6f26f65204e50364d2d6f6f
-    head: 62cf8b7d3acb8425a6f26f65204e50364d2d6f6f
+    base: 8759ffb1e2138f3da6c30baa54d1f81e0f6afa63
+    head: 8759ffb1e2138f3da6c30baa54d1f81e0f6afa63
   versions/1.47/extensions/EnhancedUpload:
     path: extensions/EnhancedUpload
     url: https://github.com/wikimedia/mediawiki-extensions-EnhancedUpload
     branch: master
-    base: e98e1b5d2701f3e3045b01beb63e811bcd1d4e50
-    head: e98e1b5d2701f3e3045b01beb63e811bcd1d4e50
+    base: 6d2cfa58ad3e50c8a5004bd592954099eebbca34
+    head: 6d2cfa58ad3e50c8a5004bd592954099eebbca34
   versions/1.47/extensions/EventBus:
     path: extensions/EventBus
     url: https://github.com/wikimedia/mediawiki-extensions-EventBus
@@ -2949,8 +2949,8 @@ repos:
     path: extensions/ImportDump
     url: https://github.com/miraheze/ImportDump
     branch: main
-    base: 6292054a839c9a76bfee7d7ff65e6a2facefe170
-    head: 6292054a839c9a76bfee7d7ff65e6a2facefe170
+    base: 118de9e6a8fd29116e692a8c91b8082307fc45d7
+    head: 118de9e6a8fd29116e692a8c91b8082307fc45d7
   versions/1.47/extensions/IncidentReporting:
     path: extensions/IncidentReporting
     url: https://github.com/miraheze/IncidentReporting
@@ -2985,8 +2985,8 @@ repos:
     path: extensions/JSBreadCrumbs
     url: https://github.com/wikimedia/mediawiki-extensions-JSBreadCrumbs
     branch: REL1_47
-    base: 951234cf690fd1b76ed3bb9da1de7eb447884353
-    head: 951234cf690fd1b76ed3bb9da1de7eb447884353
+    base: 1a02caf7188014953dd939d9822401ba6b2ed80d
+    head: 1a02caf7188014953dd939d9822401ba6b2ed80d
   versions/1.47/extensions/JavascriptSlideshow:
     path: extensions/JavascriptSlideshow
     url: https://github.com/wikimedia/mediawiki-extensions-JavascriptSlideshow
@@ -3045,8 +3045,8 @@ repos:
     path: extensions/Lingo
     url: https://github.com/wikimedia/mediawiki-extensions-Lingo
     branch: REL1_47
-    base: 43f94bb15b07bba11e490237478b386d35f9b4fb
-    head: 43f94bb15b07bba11e490237478b386d35f9b4fb
+    base: b5bf6a9a124f9eaf563edb81ccd8cd955b9bee80
+    head: b5bf6a9a124f9eaf563edb81ccd8cd955b9bee80
   versions/1.47/extensions/LinkCards:
     path: extensions/LinkCards
     url: https://github.com/wikimedia/mediawiki-extensions-LinkCards
@@ -3111,8 +3111,8 @@ repos:
     path: extensions/ManageWiki
     url: https://github.com/miraheze/ManageWiki
     branch: main
-    base: 9f8614646ff2bb57835c2d1792b81a499cab8768
-    head: 9f8614646ff2bb57835c2d1792b81a499cab8768
+    base: c42a889c6324720a8fba0410e99a22cd0d76539a
+    head: c42a889c6324720a8fba0410e99a22cd0d76539a
   versions/1.47/extensions/MassEditRegex:
     path: extensions/MassEditRegex
     url: https://github.com/wikimedia/mediawiki-extensions-MassEditRegex
@@ -3129,8 +3129,8 @@ repos:
     path: extensions/Math
     url: https://github.com/wikimedia/mediawiki-extensions-Math
     branch: REL1_47
-    base: 96b84cd2298241961f3c9022f3e3dc509c903d11
-    head: 96b84cd2298241961f3c9022f3e3dc509c903d11
+    base: 7612612ab8a04a8872e203b0ab64f2898d48721f
+    head: 7612612ab8a04a8872e203b0ab64f2898d48721f
   versions/1.47/extensions/MatomoAnalytics:
     path: extensions/MatomoAnalytics
     url: https://github.com/miraheze/MatomoAnalytics
@@ -3165,8 +3165,8 @@ repos:
     path: extensions/MirahezeMagic
     url: https://github.com/miraheze/MirahezeMagic
     branch: main
-    base: 1331ba72c9b46fadd6c451f8262a5efccb8f9358
-    head: 1331ba72c9b46fadd6c451f8262a5efccb8f9358
+    base: 981e1acb2205c116e1792366b83faadf45e344c0
+    head: 981e1acb2205c116e1792366b83faadf45e344c0
   versions/1.47/extensions/MobileDetect:
     path: extensions/MobileDetect
     url: https://github.com/wikimedia/mediawiki-extensions-MobileDetect
@@ -3309,8 +3309,8 @@ repos:
     path: extensions/OOJSPlus
     url: https://github.com/wikimedia/mediawiki-extensions-OOJSPlus.git
     branch: REL1_47
-    base: 09af84bad16d11950544e53e4bd7bcb7fa7411e1
-    head: 09af84bad16d11950544e53e4bd7bcb7fa7411e1
+    base: 04a43752f726285fceaabe9bf966b47ad59ad706
+    head: 04a43752f726285fceaabe9bf966b47ad59ad706
   versions/1.47/extensions/OpenGraphMeta:
     path: extensions/OpenGraphMeta
     url: https://github.com/wikimedia/mediawiki-extensions-OpenGraphMeta
@@ -3459,8 +3459,8 @@ repos:
     path: extensions/PortableInfobox
     url: https://github.com/Universal-Omega/PortableInfobox
     branch: main
-    base: a63e0a542c3f40b62af65eb16e34bd2b056d92bf
-    head: a63e0a542c3f40b62af65eb16e34bd2b056d92bf
+    base: 9ba48642d0cf0e36b5200351194480a1886ab0ef
+    head: 9ba48642d0cf0e36b5200351194480a1886ab0ef
   versions/1.47/extensions/Preloader:
     path: extensions/Preloader
     url: https://github.com/wikimedia/mediawiki-extensions-Preloader
@@ -3687,20 +3687,20 @@ repos:
     path: extensions/SimpleBatchUpload
     url: https://github.com/ProfessionalWiki/SimpleBatchUpload
     branch: master
-    base: 8cb125b955fc27dcd4d18f52a9cdea71589fea31
-    head: 8cb125b955fc27dcd4d18f52a9cdea71589fea31
+    base: 8e85ffaf789298bd229ea31ea9d482c0f17d2066
+    head: 8e85ffaf789298bd229ea31ea9d482c0f17d2066
   versions/1.47/extensions/SimpleBlogPage:
     path: extensions/SimpleBlogPage
     url: https://github.com/wikimedia/mediawiki-extensions-SimpleBlogPage
     branch: REL1_47
-    base: 91f716600d067647edfd570acf321d1f1db042cf
-    head: 91f716600d067647edfd570acf321d1f1db042cf
+    base: 9b79cfd61a3b265e1032b4b9a75dd4e44e116708
+    head: 9b79cfd61a3b265e1032b4b9a75dd4e44e116708
   versions/1.47/extensions/SimpleChanges:
     path: extensions/SimpleChanges
     url: https://github.com/wikimedia/mediawiki-extensions-SimpleChanges
     branch: REL1_47
-    base: 48d1f1e666386f8f2e5a1ef661dbad737cc67c66
-    head: 48d1f1e666386f8f2e5a1ef661dbad737cc67c66
+    base: c2dd893ac545fa0f43c45e697e68bb1df9a1adc9
+    head: c2dd893ac545fa0f43c45e697e68bb1df9a1adc9
   versions/1.47/extensions/SimpleTooltip:
     path: extensions/SimpleTooltip
     url: https://github.com/Universal-Omega/SimpleTooltip
@@ -3711,8 +3711,8 @@ repos:
     path: extensions/SkinPerPage
     url: https://github.com/wikimedia/mediawiki-extensions-SkinPerPage
     branch: REL1_47
-    base: 89cc4374636613d4bd0e23dbda703c2cd7e22c93
-    head: 89cc4374636613d4bd0e23dbda703c2cd7e22c93
+    base: 1e13e8eb046ed87f42644a1478fd0e1eaf358bfa
+    head: 1e13e8eb046ed87f42644a1478fd0e1eaf358bfa
   versions/1.47/extensions/SnapBlocks:
     path: extensions/SnapBlocks
     url: https://github.com/snap-blocks/mw-snapblocks
@@ -3729,20 +3729,20 @@ repos:
     path: extensions/SocialProfile
     url: https://github.com/wikimedia/mediawiki-extensions-SocialProfile
     branch: REL1_47
-    base: 3381d50f9b689ca3a01d0f2efd4140ef2e70ceb1
-    head: 3381d50f9b689ca3a01d0f2efd4140ef2e70ceb1
+    base: 689348c0e06fbf651b1cc21e0b80d6c754ce5e87
+    head: 689348c0e06fbf651b1cc21e0b80d6c754ce5e87
   versions/1.47/extensions/SoftRedirector:
     path: extensions/SoftRedirector
     url: https://github.com/wikimedia/mediawiki-extensions-SoftRedirector
     branch: REL1_47
-    base: a6e31b7e61886e18a7f579058b205ff6f0e7d551
-    head: a6e31b7e61886e18a7f579058b205ff6f0e7d551
+    base: 078e5fc96b38c4047acfe3660553b8586343c20c
+    head: 078e5fc96b38c4047acfe3660553b8586343c20c
   versions/1.47/extensions/SpamBlacklist:
     path: extensions/SpamBlacklist
     url: https://github.com/wikimedia/mediawiki-extensions-SpamBlacklist
     branch: REL1_47
-    base: 37d9f8c6e7a1460bb3a9e1888a2a62f0f4335a7c
-    head: 37d9f8c6e7a1460bb3a9e1888a2a62f0f4335a7c
+    base: 7b818abd67c3a4ccad29fdbd73331b5c86cc25db
+    head: 7b818abd67c3a4ccad29fdbd73331b5c86cc25db
   versions/1.47/extensions/SpeciallyCursed:
     path: extensions/SpeciallyCursed
     url: https://git.average.name/BlankEclair/SpeciallyCursed
@@ -3753,32 +3753,32 @@ repos:
     path: extensions/Spoilers
     url: https://github.com/Telshin/Spoilers
     branch: master
-    base: 25e5a9098c6217336f8caf495f7dd97e643c39bb
-    head: 25e5a9098c6217336f8caf495f7dd97e643c39bb
+    base: f22728cf54318ab9f3e4fc6167112cf94dd7b099
+    head: f22728cf54318ab9f3e4fc6167112cf94dd7b099
   versions/1.47/extensions/Spring:
     path: extensions/Spring
     url: https://github.com/WikiOasis/Spring
     branch: main
-    base: 6badde6cbd9571ff99345de98d6e6335aa8193c2
-    head: 6badde6cbd9571ff99345de98d6e6335aa8193c2
+    base: cd3512f7cfb1fb5c8321d1f2681b8d1cda92cbc5
+    head: cd3512f7cfb1fb5c8321d1f2681b8d1cda92cbc5
   versions/1.47/extensions/StandardDialogs:
     path: extensions/StandardDialogs
     url: https://github.com/wikimedia/mediawiki-extensions-StandardDialogs
     branch: REL1_47
-    base: b0916478f84dc63b9c636cf20cc380be571f45fd
-    head: b0916478f84dc63b9c636cf20cc380be571f45fd
+    base: ef60cd0695292b4243629fc61c11650b0bb4d239
+    head: ef60cd0695292b4243629fc61c11650b0bb4d239
   versions/1.47/extensions/StopForumSpam:
     path: extensions/StopForumSpam
     url: https://github.com/wikimedia/mediawiki-extensions-StopForumSpam
     branch: REL1_47
-    base: fe9ba515185bedff51452aab9bb0bdebc72e728b
-    head: fe9ba515185bedff51452aab9bb0bdebc72e728b
+    base: c1b4b15fd58647029acb4adc4e7559648dda326e
+    head: c1b4b15fd58647029acb4adc4e7559648dda326e
   versions/1.47/extensions/StructuredNavigation:
     path: extensions/StructuredNavigation
     url: https://github.com/wikimedia/mediawiki-extensions-StructuredNavigation
     branch: REL1_47
-    base: de143ef847835852096d17e5b4df6e1f4fa1030c
-    head: d40689e461b383065e7465879c805e382067c7c2
+    base: f52e3be972cfdbd79d9b3babe0b027bc90e9ee07
+    head: baaab45b4ffb5e2ae718680a5f8a7ebce0b2ebaa
     patches:
       - name: structurednavigation-json-schema-6
         source: patch structurednavigation-json-schema-6.patch
@@ -3787,26 +3787,26 @@ repos:
     path: extensions/SubPageList3
     url: https://github.com/wikimedia/mediawiki-extensions-SubPageList3
     branch: REL1_47
-    base: 92c42850b8c1ca0880ac13bad658cbd649228bbf
-    head: 92c42850b8c1ca0880ac13bad658cbd649228bbf
+    base: 3bf031690b80da83f6695197b8970913c0c273fb
+    head: 3bf031690b80da83f6695197b8970913c0c273fb
   versions/1.47/extensions/SubpageFun:
     path: extensions/SubpageFun
     url: https://github.com/wikimedia/mediawiki-extensions-SubpageFun
     branch: REL1_47
-    base: d0773fce036cb935129edcf1d73159390ea5eec2
-    head: d0773fce036cb935129edcf1d73159390ea5eec2
+    base: 5c4539427c29e627f16a18ac3f3290accf24b05f
+    head: 5c4539427c29e627f16a18ac3f3290accf24b05f
   versions/1.47/extensions/SyntaxHighlight_GeSHi:
     path: extensions/SyntaxHighlight_GeSHi
     url: https://github.com/wikimedia/mediawiki-extensions-SyntaxHighlight_GeSHi
     branch: REL1_47
-    base: ad5efb1865a14cea913488807546250ff3e87f20
-    head: ad5efb1865a14cea913488807546250ff3e87f20
+    base: 179b848d83db14a78dee231f0d00053fd10d4e9b
+    head: 179b848d83db14a78dee231f0d00053fd10d4e9b
   versions/1.47/extensions/TabberNeue:
     path: extensions/TabberNeue
     url: https://github.com/StarCitizenTools/mediawiki-extensions-TabberNeue
     branch: main
-    base: 659b4115b53d649cf5a93212ddceee4a744c70ef
-    head: 659b4115b53d649cf5a93212ddceee4a744c70ef
+    base: 3b695fe2015983c625d7f4fd0d03bd2676f44cbd
+    head: 3b695fe2015983c625d7f4fd0d03bd2676f44cbd
   versions/1.47/extensions/TableProgressTracking:
     path: extensions/TableProgressTracking
     url: https://github.com/Telepedia/TableProgressTracking
@@ -3823,20 +3823,20 @@ repos:
     path: extensions/TemplateData
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateData
     branch: REL1_47
-    base: d35bff1974c0a09965a0a8562b56560ffa0b78d2
-    head: d35bff1974c0a09965a0a8562b56560ffa0b78d2
+    base: 0a52499cb436f366e793ef27e08f2ad0f6a9660e
+    head: 0a52499cb436f366e793ef27e08f2ad0f6a9660e
   versions/1.47/extensions/TemplateSandbox:
     path: extensions/TemplateSandbox
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateSandbox
     branch: REL1_47
-    base: 7b0f3389f54d8c4f88ba5dedf85632468d82722f
-    head: 7b0f3389f54d8c4f88ba5dedf85632468d82722f
+    base: 0ddb9e5b3a4b883f5dfd9e040bd35df743f92098
+    head: 0ddb9e5b3a4b883f5dfd9e040bd35df743f92098
   versions/1.47/extensions/TemplateStyles:
     path: extensions/TemplateStyles
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateStyles
     branch: REL1_47
-    base: 1a010f8c812d446572994a850e4f3843d26b4ef9
-    head: 1a010f8c812d446572994a850e4f3843d26b4ef9
+    base: 07f62df25959d1c2ff12418e7b92119faabad32b
+    head: 07f62df25959d1c2ff12418e7b92119faabad32b
   versions/1.47/extensions/TemplateStylesExtender:
     path: extensions/TemplateStylesExtender
     url: https://github.com/octfx/mediawiki-extensions-TemplateStylesExtender
@@ -3847,32 +3847,32 @@ repos:
     path: extensions/TemplateWizard
     url: https://github.com/wikimedia/mediawiki-extensions-TemplateWizard
     branch: REL1_47
-    base: 2d33d88793625700909df099a1bb2771b085a77c
-    head: 2d33d88793625700909df099a1bb2771b085a77c
+    base: 89689c80bef24ea5905d1ca891bb0133603d8c72
+    head: 89689c80bef24ea5905d1ca891bb0133603d8c72
   versions/1.47/extensions/TestKitchen:
     path: extensions/TestKitchen
     url: https://github.com/wikimedia/mediawiki-extensions-TestKitchen
     branch: REL1_47
-    base: 8f380a3c039e4615840b4c0dfe31477f45b7fd20
-    head: 8f380a3c039e4615840b4c0dfe31477f45b7fd20
+    base: 458d8bc43750918d68eea9f98dc4da59f4c55ee5
+    head: 458d8bc43750918d68eea9f98dc4da59f4c55ee5
   versions/1.47/extensions/TextExtracts:
     path: extensions/TextExtracts
     url: https://github.com/wikimedia/mediawiki-extensions-TextExtracts
     branch: REL1_47
-    base: e0eeca8a396dd50a9e7742646a88cc96d1ce29df
-    head: e0eeca8a396dd50a9e7742646a88cc96d1ce29df
+    base: ed160ea45ae54013385f49e3fedfe9f35e6cdf63
+    head: ed160ea45ae54013385f49e3fedfe9f35e6cdf63
   versions/1.47/extensions/Thanks:
     path: extensions/Thanks
     url: https://github.com/wikimedia/mediawiki-extensions-Thanks
     branch: REL1_47
-    base: 2e9f30946442aea46564e907893b95c2df4a65d7
-    head: 2e9f30946442aea46564e907893b95c2df4a65d7
+    base: 0f416c297e24ce5819cc87955de568f7a515e3c5
+    head: 0f416c297e24ce5819cc87955de568f7a515e3c5
   versions/1.47/extensions/Theme:
     path: extensions/Theme
     url: https://github.com/wikimedia/mediawiki-extensions-Theme
     branch: REL1_47
-    base: 9beeb1ae603d90c8cb2c1e98878876905cc3197d
-    head: 9beeb1ae603d90c8cb2c1e98878876905cc3197d
+    base: 5a319bd8b67b8be28a4929717281c153f5a8a132
+    head: 5a319bd8b67b8be28a4929717281c153f5a8a132
   versions/1.47/extensions/ThemeToggle:
     path: extensions/ThemeToggle
     url: https://github.com/wiki-gg-oss/mediawiki-extensions-ThemeToggle
@@ -3889,20 +3889,20 @@ repos:
     path: extensions/TimeMachine
     url: https://github.com/wikimedia/mediawiki-extensions-TimeMachine
     branch: REL1_47
-    base: 22ab6ba06136895ff3e20785e0faf4c78e2c6718
-    head: 22ab6ba06136895ff3e20785e0faf4c78e2c6718
+    base: a11cb8ce423315e3ed8c4ff5fbbff9911c76ea7a
+    head: a11cb8ce423315e3ed8c4ff5fbbff9911c76ea7a
   versions/1.47/extensions/TimedMediaHandler:
     path: extensions/TimedMediaHandler
     url: https://github.com/wikimedia/mediawiki-extensions-TimedMediaHandler
     branch: REL1_47
-    base: 95c9c344d187c9676fc1ea113ca14146c0b010a8
-    head: 95c9c344d187c9676fc1ea113ca14146c0b010a8
+    base: 4af84e2366a25a12bc0963cf1a9506bb8756429b
+    head: 4af84e2366a25a12bc0963cf1a9506bb8756429b
   versions/1.47/extensions/Timeline:
     path: extensions/Timeline
     url: https://github.com/wikimedia/mediawiki-extensions-Timeline
     branch: REL1_47
-    base: b90d6f432dfc7a93b73ba33428d14314b8a3584b
-    head: b90d6f432dfc7a93b73ba33428d14314b8a3584b
+    base: d13c0626af3f1aa5d9040433dc22a10c514535cf
+    head: d13c0626af3f1aa5d9040433dc22a10c514535cf
   versions/1.47/extensions/TimezoneConverter:
     path: extensions/TimezoneConverter
     url: https://github.com/samwilson/TimezoneConverter
@@ -3913,44 +3913,44 @@ repos:
     path: extensions/TitleBlacklist
     url: https://github.com/wikimedia/mediawiki-extensions-TitleBlacklist
     branch: REL1_47
-    base: c0a97e49363e86fe847ef5fb5df5330383d7c67c
-    head: c0a97e49363e86fe847ef5fb5df5330383d7c67c
+    base: 7d65c494bb0d7ea6762d3d5ccd5a50eafe3aff68
+    head: 7d65c494bb0d7ea6762d3d5ccd5a50eafe3aff68
   versions/1.47/extensions/TitleIcon:
     path: extensions/TitleIcon
     url: https://github.com/wikimedia/mediawiki-extensions-TitleIcon
     branch: REL1_47
-    base: a16773459586b4f1a679b330a2732c420bab67fb
-    head: a16773459586b4f1a679b330a2732c420bab67fb
+    base: 537b453654f17a74b6177de204df490aa476974b
+    head: 537b453654f17a74b6177de204df490aa476974b
   versions/1.47/extensions/TitleKey:
     path: extensions/TitleKey
     url: https://github.com/wikimedia/mediawiki-extensions-TitleKey
     branch: REL1_47
-    base: d7ace7a361320398de76a9f55433b151af47f9b4
-    head: d7ace7a361320398de76a9f55433b151af47f9b4
+    base: fe9a7a5567003c16a3ea61d1e4c9f322ebcb443c
+    head: fe9a7a5567003c16a3ea61d1e4c9f322ebcb443c
   versions/1.47/extensions/TocTree:
     path: extensions/TocTree
     url: https://github.com/wikimedia/mediawiki-extensions-TocTree
     branch: REL1_47
-    base: 9ac0bde5be3708590def4a0a3284335541088394
-    head: 9ac0bde5be3708590def4a0a3284335541088394
+    base: fa5aa47bd51e78cf8c2c4bf1cf12091554cf3925
+    head: fa5aa47bd51e78cf8c2c4bf1cf12091554cf3925
   versions/1.47/extensions/TorBlock:
     path: extensions/TorBlock
     url: https://github.com/wikimedia/mediawiki-extensions-TorBlock
     branch: REL1_47
-    base: c555c5a2e8377a51881800cf15f4bda3d48536c0
-    head: c555c5a2e8377a51881800cf15f4bda3d48536c0
+    base: da93e3cc5f2270b57785153b4996c24af5acb63d
+    head: da93e3cc5f2270b57785153b4996c24af5acb63d
   versions/1.47/extensions/Translate:
     path: extensions/Translate
     url: https://github.com/wikimedia/mediawiki-extensions-Translate
     branch: REL1_47
-    base: 1d68c88ed132734cbe17c3bae287743c6ec89b03
-    head: 1d68c88ed132734cbe17c3bae287743c6ec89b03
+    base: c2374526f3022d3a10affe9cec3e743e42add3b3
+    head: c2374526f3022d3a10affe9cec3e743e42add3b3
   versions/1.47/extensions/TranslationNotifications:
     path: extensions/TranslationNotifications
     url: https://github.com/wikimedia/mediawiki-extensions-TranslationNotifications
     branch: REL1_47
-    base: 55e1a66d7fe96486498f5e1ba5c36a60223fa201
-    head: 55e1a66d7fe96486498f5e1ba5c36a60223fa201
+    base: 0135cc25e1ccc0c233a822d3ab1bf02e95a64861
+    head: 0135cc25e1ccc0c233a822d3ab1bf02e95a64861
   versions/1.47/extensions/TreeAndMenu:
     path: extensions/TreeAndMenu
     url: https://github.com/debtcompliance/TreeAndMenu
@@ -3961,62 +3961,62 @@ repos:
     path: extensions/TwoColConflict
     url: https://github.com/wikimedia/mediawiki-extensions-TwoColConflict
     branch: REL1_47
-    base: 59e62fdeceafd9353ba4ab48dbf3b4b2f9acc0f3
-    head: 59e62fdeceafd9353ba4ab48dbf3b4b2f9acc0f3
+    base: 51d042c39da80dfff10948d1be9b5a31dc879793
+    head: 51d042c39da80dfff10948d1be9b5a31dc879793
   versions/1.47/extensions/UniversalLanguageSelector:
     path: extensions/UniversalLanguageSelector
     url: https://github.com/wikimedia/mediawiki-extensions-UniversalLanguageSelector
     branch: REL1_47
-    base: 99753ad6962562cbbe4def3747b038e3df581563
-    head: 99753ad6962562cbbe4def3747b038e3df581563
+    base: da6d30dcb0d5b1981885999ebf3690c8a616339f
+    head: da6d30dcb0d5b1981885999ebf3690c8a616339f
   versions/1.47/extensions/UnlinkedWikibase:
     path: extensions/UnlinkedWikibase
     url: https://github.com/wikimedia/mediawiki-extensions-UnlinkedWikibase
     branch: REL1_47
-    base: e120e17d7ee741c57c9094836c4c068dc37acb1f
-    head: e120e17d7ee741c57c9094836c4c068dc37acb1f
+    base: 1b6d1f577bb4e61406ac04c7c252ad7b298cf69f
+    head: 1b6d1f577bb4e61406ac04c7c252ad7b298cf69f
   versions/1.47/extensions/UnusedRedirects:
     path: extensions/UnusedRedirects
     url: https://github.com/wikimedia/mediawiki-extensions-UnusedRedirects
     branch: REL1_47
-    base: 9c231850cd5dc8a9accafdd23175750b13de229e
-    head: 9c231850cd5dc8a9accafdd23175750b13de229e
+    base: 9b383a36f2c4315987f46ef3d501336e5114aa15
+    head: 9b383a36f2c4315987f46ef3d501336e5114aa15
   versions/1.47/extensions/UploadWizard:
     path: extensions/UploadWizard
     url: https://github.com/wikimedia/mediawiki-extensions-UploadWizard
     branch: REL1_47
-    base: 51a93956004dc67cb558ec476f4e71b9832cc97c
-    head: 51a93956004dc67cb558ec476f4e71b9832cc97c
+    base: 6a2a456a73b3f516ddcd5cc7434a3ff9a544d9f1
+    head: 6a2a456a73b3f516ddcd5cc7434a3ff9a544d9f1
   versions/1.47/extensions/UploadsLink:
     path: extensions/UploadsLink
     url: https://github.com/wikimedia/mediawiki-extensions-UploadsLink
     branch: REL1_47
-    base: 75461bf3ccf2e2bf382c85ae3d1e8a062ed83d09
-    head: 75461bf3ccf2e2bf382c85ae3d1e8a062ed83d09
+    base: a2e88043b965613aad2615e6dd9e71fe004188d9
+    head: a2e88043b965613aad2615e6dd9e71fe004188d9
   versions/1.47/extensions/UrlGetParameters:
     path: extensions/UrlGetParameters
     url: https://github.com/wikimedia/mediawiki-extensions-UrlGetParameters
     branch: REL1_47
-    base: c15fdb2244aa0e8d25d8b5d3953fc0481907281f
-    head: c15fdb2244aa0e8d25d8b5d3953fc0481907281f
+    base: 13bbcc2534c007875116822ff55b60791232a31a
+    head: 13bbcc2534c007875116822ff55b60791232a31a
   versions/1.47/extensions/UrlShortener:
     path: extensions/UrlShortener
     url: https://github.com/wikimedia/mediawiki-extensions-UrlShortener
     branch: REL1_47
-    base: 28bed817e08945cbfb43f7b295bed2ce753a219d
-    head: 28bed817e08945cbfb43f7b295bed2ce753a219d
+    base: edf269f1323602448b3b067aae0e4d4ca74adac7
+    head: edf269f1323602448b3b067aae0e4d4ca74adac7
   versions/1.47/extensions/UserFunctions:
     path: extensions/UserFunctions
     url: https://github.com/wikimedia/mediawiki-extensions-UserFunctions
     branch: REL1_47
-    base: 7f8fb11da1874e5e7e1a3db8cd05840723b04b91
-    head: 7f8fb11da1874e5e7e1a3db8cd05840723b04b91
+    base: d02ed6271dd3ca47a359e253bd19514c0bde8905
+    head: d02ed6271dd3ca47a359e253bd19514c0bde8905
   versions/1.47/extensions/UserPageEditProtection:
     path: extensions/UserPageEditProtection
     url: https://github.com/wikimedia/mediawiki-extensions-UserPageEditProtection
     branch: REL1_47
-    base: ec66e6a00c9cc650c180bfbcf875c5776b92eefa
-    head: ec66e6a00c9cc650c180bfbcf875c5776b92eefa
+    base: 84fe8054452ef779bc183a9ee12e1e770e203990
+    head: 84fe8054452ef779bc183a9ee12e1e770e203990
   versions/1.47/extensions/UserProfileV2:
     path: extensions/UserProfileV2
     url: https://gitlab.com/telepedia/extensions/userprofilev2
@@ -4027,8 +4027,8 @@ repos:
     path: extensions/VEForAll
     url: https://github.com/wikimedia/mediawiki-extensions-VEForAll
     branch: REL1_47
-    base: 9f798052a0660b5ef2b6db0092d0aea1d41793ac
-    head: 9f798052a0660b5ef2b6db0092d0aea1d41793ac
+    base: d61222aacd4e56bc97de79d64820993e9afda919
+    head: d61222aacd4e56bc97de79d64820993e9afda919
   versions/1.47/extensions/Variables:
     path: extensions/Variables
     url: https://github.com/wikimedia/mediawiki-extensions-Variables
@@ -4045,8 +4045,8 @@ repos:
     path: extensions/Video
     url: https://github.com/wikimedia/mediawiki-extensions-Video
     branch: REL1_47
-    base: 1f3a02f72bf2a25d2077f3cc27fd0c634d800519
-    head: 1f3a02f72bf2a25d2077f3cc27fd0c634d800519
+    base: b7309d625806f042592b4be179e769c648efe754
+    head: b7309d625806f042592b4be179e769c648efe754
   versions/1.47/extensions/VisualEditor:
     path: extensions/VisualEditor
     url: https://github.com/wikimedia/mediawiki-extensions-VisualEditor
@@ -4057,44 +4057,44 @@ repos:
     path: extensions/VoteNY
     url: https://github.com/wikimedia/mediawiki-extensions-VoteNY
     branch: REL1_47
-    base: 0ab208d6723799520ce5fb7986757704ea46d344
-    head: 0ab208d6723799520ce5fb7986757704ea46d344
+    base: 6ff02d68bbf0783e074aec50cda5ad9c473864b6
+    head: 6ff02d68bbf0783e074aec50cda5ad9c473864b6
   versions/1.47/extensions/WebChat:
     path: extensions/WebChat
     url: https://github.com/wikimedia/mediawiki-extensions-WebChat.git
     branch: REL1_47
-    base: 0783d9728a69f93ae04d0ff8dd7a72884487bfba
-    head: 0783d9728a69f93ae04d0ff8dd7a72884487bfba
+    base: f8c6d60be2cb82967b43e8337af14c7bd721fd40
+    head: f8c6d60be2cb82967b43e8337af14c7bd721fd40
   versions/1.47/extensions/WikiCategoryTagCloud:
     path: extensions/WikiCategoryTagCloud
     url: https://github.com/wikimedia/mediawiki-extensions-WikiCategoryTagCloud
     branch: REL1_47
-    base: 509900917f767b6b7e2834eda6ef645116869f01
-    head: 509900917f767b6b7e2834eda6ef645116869f01
+    base: 5b4dc5f7cc5684139db1ed065fcf0d9cdc30e1d9
+    head: 5b4dc5f7cc5684139db1ed065fcf0d9cdc30e1d9
   versions/1.47/extensions/WikiDiscover:
     path: extensions/WikiDiscover
     url: https://github.com/miraheze/WikiDiscover
     branch: main
-    base: 31d26fdc77e86defba9c300562f0d5b284819868
-    head: 31d26fdc77e86defba9c300562f0d5b284819868
+    base: 33d2788e33fc69dd3b6b1e62314a41e56b0663cf
+    head: 33d2788e33fc69dd3b6b1e62314a41e56b0663cf
   versions/1.47/extensions/WikiEditor:
     path: extensions/WikiEditor
     url: https://github.com/wikimedia/mediawiki-extensions-WikiEditor
     branch: REL1_47
-    base: e86d94f3ecbb026a3b146d776aa1bc616c63f483
-    head: e86d94f3ecbb026a3b146d776aa1bc616c63f483
+    base: baed27e2bc603711f1fbf520889968d7b3ce8dfe
+    head: baed27e2bc603711f1fbf520889968d7b3ce8dfe
   versions/1.47/extensions/WikiForum:
     path: extensions/WikiForum
     url: https://github.com/wikimedia/mediawiki-extensions-WikiForum
     branch: REL1_47
-    base: 16d981ed9c56674c0b89bbf81ba13117d51ff764
-    head: 16d981ed9c56674c0b89bbf81ba13117d51ff764
+    base: 7a2b39d549763283000070a926275837b3f71db0
+    head: 7a2b39d549763283000070a926275837b3f71db0
   versions/1.47/extensions/WikiLove:
     path: extensions/WikiLove
     url: https://github.com/wikimedia/mediawiki-extensions-WikiLove
     branch: REL1_47
-    base: d768167cb67287492674279d1ede4c300461fb47
-    head: d768167cb67287492674279d1ede4c300461fb47
+    base: b6b048ceb8f5f347867394e5be5f8040089bd2f3
+    head: b6b048ceb8f5f347867394e5be5f8040089bd2f3
   versions/1.47/extensions/WikiSEO:
     path: extensions/WikiSEO
     url: https://github.com/wikimedia/mediawiki-extensions-WikiSEO
@@ -4105,20 +4105,20 @@ repos:
     path: extensions/WikiTextLoggedInOut
     url: https://github.com/wikimedia/mediawiki-extensions-WikiTextLoggedInOut
     branch: REL1_47
-    base: 190bcc8256b9d939f5b0bc7bef6019b3063a6ec7
-    head: 190bcc8256b9d939f5b0bc7bef6019b3063a6ec7
+    base: f1881dce070c1d6a513c5aea11791b5f3a8b4f81
+    head: f1881dce070c1d6a513c5aea11791b5f3a8b4f81
   versions/1.47/extensions/Wikibase:
     path: extensions/Wikibase
     url: https://github.com/wikimedia/Wikibase
     branch: REL1_47
-    base: 6d4ab137292880054e46bcbc7434c1fb7134ef78
-    head: 6d4ab137292880054e46bcbc7434c1fb7134ef78
+    base: d2c7d6d2d210fe0e8ce9a85995c0043bc2858f5f
+    head: d2c7d6d2d210fe0e8ce9a85995c0043bc2858f5f
   versions/1.47/extensions/WikibaseCirrusSearch:
     path: extensions/WikibaseCirrusSearch
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseCirrusSearch
     branch: REL1_47
-    base: 753e081e26dee3d9a77b99b5bdb265488ec133f2
-    head: 753e081e26dee3d9a77b99b5bdb265488ec133f2
+    base: ffb4a818d69b3bfcafef4470e2e1cbda20371e3b
+    head: ffb4a818d69b3bfcafef4470e2e1cbda20371e3b
   versions/1.47/extensions/WikibaseEdtf:
     path: extensions/WikibaseEdtf
     url: https://github.com/ProfessionalWiki/WikibaseEdtf
@@ -4129,14 +4129,14 @@ repos:
     path: extensions/WikibaseLexeme
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseLexeme
     branch: REL1_47
-    base: 54624f6e051c1e57b98042091c70b5612e6f5d4d
-    head: 54624f6e051c1e57b98042091c70b5612e6f5d4d
+    base: 9895ef267af3f6083d85ee7dbb251a3abd3290f3
+    head: 9895ef267af3f6083d85ee7dbb251a3abd3290f3
   versions/1.47/extensions/WikibaseLexemeCirrusSearch:
     path: extensions/WikibaseLexemeCirrusSearch
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseLexemeCirrusSearch
     branch: REL1_47
-    base: 1dbcbe23b0261123e18c829569a51682a1191241
-    head: 1dbcbe23b0261123e18c829569a51682a1191241
+    base: 7bed88fbd0d785c1c30664a784a74d1976368bec
+    head: 7bed88fbd0d785c1c30664a784a74d1976368bec
   versions/1.47/extensions/WikibaseLocalMedia:
     path: extensions/WikibaseLocalMedia
     url: https://github.com/ProfessionalWiki/WikibaseLocalMedia
@@ -4153,26 +4153,26 @@ repos:
     path: extensions/WikibaseQualityConstraints
     url: https://github.com/wikimedia/mediawiki-extensions-WikibaseQualityConstraints
     branch: REL1_47
-    base: a956b8d770cc614e6944533e8919d5d82af26bb3
-    head: a956b8d770cc614e6944533e8919d5d82af26bb3
+    base: 1bb05833ccfe6367c658843929127ce7a6f7fabe
+    head: 1bb05833ccfe6367c658843929127ce7a6f7fabe
   versions/1.47/extensions/WikidataPageBanner:
     path: extensions/WikidataPageBanner
     url: https://github.com/wikimedia/mediawiki-extensions-WikidataPageBanner
     branch: REL1_47
-    base: 33ce0be2e0fce858f04dd69d202fc242e39e60b6
-    head: 33ce0be2e0fce858f04dd69d202fc242e39e60b6
+    base: 73f92402c8545939bf06cd15ee484a865251423b
+    head: 73f92402c8545939bf06cd15ee484a865251423b
   versions/1.47/extensions/WikimediaEvents:
     path: extensions/WikimediaEvents
     url: https://github.com/wikimedia/mediawiki-extensions-WikimediaEvents
     branch: REL1_47
-    base: 9bf28349faa4e74b1be19bf7871aac29769b92b0
-    head: 9bf28349faa4e74b1be19bf7871aac29769b92b0
+    base: e56e274c480fb4a5fbd73a5382efa600a5e5f761
+    head: e56e274c480fb4a5fbd73a5382efa600a5e5f761
   versions/1.47/extensions/WikimediaIncubator:
     path: extensions/WikimediaIncubator
     url: https://github.com/wikimedia/mediawiki-extensions-WikimediaIncubator
     branch: REL1_47
-    base: e6d0cd53bb7d23b1f7194f2c69dca01f4a0100cd
-    head: e6d0cd53bb7d23b1f7194f2c69dca01f4a0100cd
+    base: e4057756d8e130099caf32cd1fef6a623773e504
+    head: e4057756d8e130099caf32cd1fef6a623773e504
   versions/1.47/extensions/WikiOasisMagic:
     path: extensions/WikiOasisMagic
     url: https://github.com/WikiOasis/WikiOasisMagic
@@ -4189,8 +4189,8 @@ repos:
     path: extensions/cldr
     url: https://github.com/wikimedia/mediawiki-extensions-cldr
     branch: REL1_47
-    base: b6c2213e438f0b3ae0b4667d0af1c59a377848cf
-    head: b6c2213e438f0b3ae0b4667d0af1c59a377848cf
+    base: 0bb7b8b0fb6209e6bbf9299fe9a786eecf3cd47f
+    head: 0bb7b8b0fb6209e6bbf9299fe9a786eecf3cd47f
   versions/1.47/extensions/mw-ScratchBlocks4:
     path: extensions/mw-ScratchBlocks4
     url: https://github.com/InternationalScratchWiki/mw-ScratchBlocks4
@@ -4201,8 +4201,8 @@ repos:
     path: extensions/wikihiero
     url: https://github.com/wikimedia/mediawiki-extensions-wikihiero
     branch: REL1_47
-    base: 970b2e65b7ed2b3cfa42d28a1a1d1dc2ab9860cf
-    head: 970b2e65b7ed2b3cfa42d28a1a1d1dc2ab9860cf
+    base: f5adcbb2ceb4c867a834b9798b358978ebca6bce
+    head: f5adcbb2ceb4c867a834b9798b358978ebca6bce
   versions/1.47/extensions/Yappin:
     path: extensions/Yappin
     url: https://github.com/lihaohong6/Yappin
@@ -4219,44 +4219,44 @@ repos:
     path: skins/apex
     url: https://github.com/wikimedia/mediawiki-skins-apex
     branch: REL1_47
-    base: f164ec680c5ed99338fb660cce10db80ba752f1e
-    head: f164ec680c5ed99338fb660cce10db80ba752f1e
+    base: cc47327081af08f99336ddabe5d630a74211fe88
+    head: cc47327081af08f99336ddabe5d630a74211fe88
   versions/1.47/skins/BlueSky:
     path: skins/BlueSky
     url: https://github.com/wikimedia/mediawiki-skins-BlueSky
     branch: REL1_47
-    base: fdf3b8f5d8468a7f40ba788261eb41f0e563afe1
-    head: fdf3b8f5d8468a7f40ba788261eb41f0e563afe1
+    base: 6b2e6c9649af844c4334e88d90971eb1f81b470f
+    head: 6b2e6c9649af844c4334e88d90971eb1f81b470f
   versions/1.47/skins/Citizen:
     path: skins/Citizen
     url: https://github.com/StarCitizenTools/mediawiki-skins-Citizen
     branch: main
-    base: 765d6a50f98111fe9d1aab9fdb51d3de6d1ba11e
-    head: 765d6a50f98111fe9d1aab9fdb51d3de6d1ba11e
+    base: 19c0fb489390cb26bee23c50b4f06687467fa032
+    head: 19c0fb489390cb26bee23c50b4f06687467fa032
   versions/1.47/skins/CologneBlue:
     path: skins/CologneBlue
     url: https://github.com/wikimedia/mediawiki-skins-CologneBlue
     branch: REL1_47
-    base: 1b92e3a78a2edc193cfdd04370248d402905aa0b
-    head: 1b92e3a78a2edc193cfdd04370248d402905aa0b
+    base: 96e67c8d095cce6a8d5cff4d4b566bb7ae2dc47f
+    head: 96e67c8d095cce6a8d5cff4d4b566bb7ae2dc47f
   versions/1.47/skins/Cosmos:
     path: skins/Cosmos
     url: https://github.com/wikimedia/mediawiki-skins-Cosmos
     branch: REL1_47
-    base: 0aa1220802a5d7b1ea0380275839c113b7344da3
-    head: 0aa1220802a5d7b1ea0380275839c113b7344da3
+    base: 8b1bcfce7dab3a725881857523efd0e49b09e08f
+    head: 8b1bcfce7dab3a725881857523efd0e49b09e08f
   versions/1.47/skins/DuskToDawn:
     path: skins/DuskToDawn
     url: https://github.com/wikimedia/mediawiki-skins-DuskToDawn
     branch: REL1_47
-    base: 7948782440115464ea2ae9392e67cac0cc0e0fb4
-    head: 7948782440115464ea2ae9392e67cac0cc0e0fb4
+    base: ddbe13b1bc3e3e7099016ef84008251c47209e86
+    head: ddbe13b1bc3e3e7099016ef84008251c47209e86
   versions/1.47/skins/erudite:
     path: skins/erudite
     url: https://github.com/wikimedia/mediawiki-skins-erudite
     branch: REL1_47
-    base: b383a850753083bc472e77c9c5eadb85e4880256
-    head: b383a850753083bc472e77c9c5eadb85e4880256
+    base: 5ccf0eeb15e70d2223072f8cd5876c6b64a28008
+    head: 5ccf0eeb15e70d2223072f8cd5876c6b64a28008
   versions/1.47/skins/Evelution:
     path: skins/Evelution
     url: https://github.com/AWikia/SkinEvelution
@@ -4267,38 +4267,38 @@ repos:
     path: skins/Femiwiki
     url: https://github.com/femiwiki/FemiwikiSkin
     branch: main
-    base: 2c484023472bf30bdfe66869a3014a3e5479e3aa
-    head: 2c484023472bf30bdfe66869a3014a3e5479e3aa
+    base: fa4c2e36024dd02f57275fc2e1493dd5be84f558
+    head: fa4c2e36024dd02f57275fc2e1493dd5be84f558
   versions/1.47/skins/Foreground:
     path: skins/Foreground
     url: https://github.com/wikimedia/mediawiki-skins-Foreground
     branch: REL1_47
-    base: 6c956cdcdbb28e1cb6d4e31a2f97b4c1e7434be3
-    head: 6c956cdcdbb28e1cb6d4e31a2f97b4c1e7434be3
+    base: a89b7461c8dcc7b2fd899db869bc1bbb96f86a2d
+    head: a89b7461c8dcc7b2fd899db869bc1bbb96f86a2d
   versions/1.47/skins/Gamepress:
     path: skins/Gamepress
     url: https://github.com/wikimedia/mediawiki-skins-Gamepress
     branch: REL1_47
-    base: 055c1bfe12862cebd6296b6f83ab06c7b731db70
-    head: 055c1bfe12862cebd6296b6f83ab06c7b731db70
+    base: d8da2ff3adebd7e64976186f75323a791b241460
+    head: d8da2ff3adebd7e64976186f75323a791b241460
   versions/1.47/skins/HasSomeColours:
     path: skins/HasSomeColours
     url: https://github.com/wikimedia/mediawiki-skins-HasSomeColours
     branch: REL1_47
-    base: 2b445c39065dc40cd74d6d638c3c34523be69bd5
-    head: 2b445c39065dc40cd74d6d638c3c34523be69bd5
+    base: 84c1ae8d06051af75078a03f9f2a684468ad32be
+    head: 84c1ae8d06051af75078a03f9f2a684468ad32be
   versions/1.47/skins/Lakeus:
     path: skins/Lakeus
     url: https://github.com/lakejason0/mediawiki-skins-Lakeus
     branch: master
-    base: 87281746e1ab5c5d85f041ddeaa16914982d9bde
-    head: 87281746e1ab5c5d85f041ddeaa16914982d9bde
+    base: 1cd3856ee80074a60240619ade56d1edbe7776fa
+    head: 1cd3856ee80074a60240619ade56d1edbe7776fa
   versions/1.47/skins/Mask:
     path: skins/Mask
     url: https://github.com/wikimedia/mediawiki-skins-Mask
     branch: REL1_47
-    base: 8a1879be453cfe54a112495f34832f00d552295e
-    head: 8a1879be453cfe54a112495f34832f00d552295e
+    base: 1149060950adf89749321199cb7269aad4e355e7
+    head: 1149060950adf89749321199cb7269aad4e355e7
   versions/1.47/skins/Medik:
     path: skins/Medik
     url: https://github.com/wikiskripta/Medik
@@ -4309,26 +4309,26 @@ repos:
     path: skins/Metrolook
     url: https://github.com/wikimedia/mediawiki-skins-Metrolook
     branch: REL1_47
-    base: 8aa6db8ccb498f64670a13680ce469f69fc447f9
-    head: 8aa6db8ccb498f64670a13680ce469f69fc447f9
+    base: 576bbdf1808145176bd197cd1211e6aa091f984a
+    head: 576bbdf1808145176bd197cd1211e6aa091f984a
   versions/1.47/skins/MinervaNeue:
     path: skins/MinervaNeue
     url: https://github.com/wikimedia/mediawiki-skins-MinervaNeue
     branch: REL1_47
-    base: 0d2344236c376e1ae376a5b6bb01117a15b548c6
-    head: 0d2344236c376e1ae376a5b6bb01117a15b548c6
+    base: 5aef6d9c4cac9c1a22208cf7377e156fe87b714a
+    head: 5aef6d9c4cac9c1a22208cf7377e156fe87b714a
   versions/1.47/skins/Mirage:
     path: skins/Mirage
     url: https://github.com/wikimedia/mediawiki-skins-Mirage
     branch: REL1_47
-    base: 84ca544ebe0cd7315fe721fa6159dc5bffc8fc8c
-    head: 84ca544ebe0cd7315fe721fa6159dc5bffc8fc8c
+    base: cfca56832a15908e72744326c5fea1b54edefa4d
+    head: cfca56832a15908e72744326c5fea1b54edefa4d
   versions/1.47/skins/Modern:
     path: skins/Modern
     url: https://github.com/wikimedia/mediawiki-skins-Modern
     branch: REL1_47
-    base: c9454d2d2bb5a7250e23e93e7857b4fdcb1ec182
-    head: c9454d2d2bb5a7250e23e93e7857b4fdcb1ec182
+    base: 6ec784ca6300c972052fdfec29054422960b3b6e
+    head: 6ec784ca6300c972052fdfec29054422960b3b6e
   versions/1.47/skins/Monaco:
     path: skins/Monaco
     url: https://github.com/wikimedia/mediawiki-skins-Monaco
@@ -4339,32 +4339,32 @@ repos:
     path: skins/MonoBook
     url: https://github.com/wikimedia/mediawiki-skins-MonoBook
     branch: REL1_47
-    base: f4806b58a0764e85b2f79bead712310c26b97554
-    head: f4806b58a0764e85b2f79bead712310c26b97554
+    base: 9e7b4b294ce084e323fc7d40bfd442779eb02438
+    head: 9e7b4b294ce084e323fc7d40bfd442779eb02438
   versions/1.47/skins/Nimbus:
     path: skins/Nimbus
     url: https://github.com/wikimedia/mediawiki-skins-Nimbus
     branch: REL1_47
-    base: a545b6aa334c7e79e39b974a114319223e1c5991
-    head: a545b6aa334c7e79e39b974a114319223e1c5991
+    base: e951efe98a3179f60371200c7c480e0669277b2a
+    head: e951efe98a3179f60371200c7c480e0669277b2a
   versions/1.47/skins/Nostalgia:
     path: skins/Nostalgia
     url: https://github.com/wikimedia/mediawiki-skins-Nostalgia
     branch: REL1_47
-    base: cfecd5a997d72d336f5e11527a2f3156412c4c1f
-    head: cfecd5a997d72d336f5e11527a2f3156412c4c1f
+    base: 3934f7d2b4536c9be400f765528b0ff5a3eee44b
+    head: 3934f7d2b4536c9be400f765528b0ff5a3eee44b
   versions/1.47/skins/Pivot:
     path: skins/Pivot
     url: https://github.com/wikimedia/mediawiki-skins-Pivot
     branch: REL1_47
-    base: 37ac6fdeb13018a6a72cd718bf87ba45d52d4d25
-    head: 37ac6fdeb13018a6a72cd718bf87ba45d52d4d25
+    base: 29ecb083c26d539dc290145dbee0dc915fe7e2ce
+    head: 29ecb083c26d539dc290145dbee0dc915fe7e2ce
   versions/1.47/skins/Refreshed:
     path: skins/Refreshed
     url: https://github.com/wikimedia/mediawiki-skins-Refreshed
     branch: REL1_47
-    base: f8cd45b493548da37c56d2190d75c9c68247968f
-    head: f8cd45b493548da37c56d2190d75c9c68247968f
+    base: 37e4ae0779cb15150327d8668a4dbda824766b4c
+    head: 37e4ae0779cb15150327d8668a4dbda824766b4c
   versions/1.47/skins/snapwikiskin:
     path: skins/snapwikiskin
     url: https://github.com/snapwiki/snapwikiskin
@@ -4375,20 +4375,20 @@ repos:
     path: skins/Splash
     url: https://github.com/wikimedia/mediawiki-skins-Splash
     branch: REL1_47
-    base: 9b4cd10d2ecca8491f02c27dc6b4ff8e4863b545
-    head: 9b4cd10d2ecca8491f02c27dc6b4ff8e4863b545
+    base: a1266276b2cba74024f984cb22a91abd1e3f57fa
+    head: a1266276b2cba74024f984cb22a91abd1e3f57fa
   versions/1.47/skins/Timeless:
     path: skins/Timeless
     url: https://github.com/wikimedia/mediawiki-skins-Timeless
     branch: REL1_47
-    base: 565274e8dd45b8aab557926baf8f7b36f557093b
-    head: 565274e8dd45b8aab557926baf8f7b36f557093b
+    base: eb5012417a15a32a74444c6b99c9cd0b29724e10
+    head: eb5012417a15a32a74444c6b99c9cd0b29724e10
   versions/1.47/skins/Truglass:
     path: skins/Truglass
     url: https://github.com/wikimedia/mediawiki-skins-Truglass
     branch: REL1_47
-    base: 97a8d51b2df92dbd581839782eecd00f24b9d835
-    head: 97a8d51b2df92dbd581839782eecd00f24b9d835
+    base: 24136926dd50706307e91bac8ec25e97c7643e57
+    head: 24136926dd50706307e91bac8ec25e97c7643e57
   versions/1.47/skins/Tweeki:
     path: skins/Tweeki
     url: https://github.com/thaider/Tweeki
@@ -4399,8 +4399,8 @@ repos:
     path: skins/Vector
     url: https://github.com/wikimedia/mediawiki-skins-Vector
     branch: REL1_47
-    base: 01f6d227b5234fc7dc53c41a67df9ff02a0673c8
-    head: 01f6d227b5234fc7dc53c41a67df9ff02a0673c8
+    base: aeafaa0e9f238c4f82d3060ba2392e35ce7aee12
+    head: aeafaa0e9f238c4f82d3060ba2392e35ce7aee12
   versions/1.47/skins/WMAU:
     path: skins/WMAU
     url: https://github.com/wikimedia/mediawiki-skins-WMAU
