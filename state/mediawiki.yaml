@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261208-203816-41a8
+run: 20261208-221741-853b
 
-deployed-at: '2026-12-08T20:42:57+00:00'
+deployed-at: '2026-12-08T22:20:33+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: 9a5d97a7acaf9ff9a3899db626c547e24f473e7f
+config: 22db81b820eaa79059e827ebcf0ef6970f4419e6
 
 composer:
   '1.47':
@@ -375,8 +375,8 @@ repos:
     path: extensions/CreateWiki
     url: https://github.com/WikiOasis/CreateWiki
     branch: main
-    base: 803f2dd771c81bf3ad7ddf01f80929cc14fe0f87
-    head: 803f2dd771c81bf3ad7ddf01f80929cc14fe0f87
+    base: aae3f36c36868c4c5acb1dc1c14a7a784d98e413
+    head: aae3f36c36868c4c5acb1dc1c14a7a784d98e413
   versions/1.47/extensions/CreatedPagesList:
     path: extensions/CreatedPagesList
     url: https://github.com/wikimedia/mediawiki-extensions-CreatedPagesList
