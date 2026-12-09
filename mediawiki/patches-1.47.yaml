@@ -14,4 +14,4 @@ patches:
   - name: ratepage-specialpage-restriction
     path: extensions/RatePage
     patch: ratepage-specialpage-restriction.patch
-    description: MW 1.47 removed the SpecialPage constructor's $restriction parameter, override getRestriction() instead (fixes fatal on Special:SpecialPages and Special: search suggestions)
+    description: MW 1.47 removed the SpecialPage constructor's $restriction parameter, override getRestriction() instead (fixes fatal on Special:SpecialPages and Special-namespace search suggestions)
