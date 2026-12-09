@@ -11,3 +11,7 @@ patches:
     path: extensions/RatePage
     patch: ratepage-getTarget-removed.patch
     description: OutputPage::getTarget() was removed in MW 1.47, use MobileFrontend context instead (fixes fatal Error on every page and api.php)
+  - name: ratepage-specialpage-restriction
+    path: extensions/RatePage
+    patch: ratepage-specialpage-restriction.patch
+    description: MW 1.47 removed the SpecialPage constructor's $restriction parameter, override getRestriction() instead (fixes fatal on Special:SpecialPages and Special-namespace search suggestions)
