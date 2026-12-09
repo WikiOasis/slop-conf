@@ -1,0 +1,22 @@
+diff --git a/includes/Special/RatePageContests.php b/includes/Special/RatePageContests.php
+index a8386c3..6d1a6dc 100644
+--- a/includes/Special/RatePageContests.php
++++ b/includes/Special/RatePageContests.php
+@@ -42,12 +42,15 @@ class RatePageContests extends SpecialPage {
+ 	private $mPermManager;
+ 
+ 	public function __construct() {
+-		parent::__construct( 'RatePageContests',
+-			'ratepage-contests-view-list' );
++		parent::__construct( 'RatePageContests' );
+ 
+ 		$this->mPermManager = MediaWikiServices::getInstance()->getPermissionManager();
+ 	}
+ 
++	public function getRestriction(): string {
++		return 'ratepage-contests-view-list';
++	}
++
+ 	/**
+ 	 * @return bool
+ 	 */
