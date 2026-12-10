@@ -1,12 +1,12 @@
 project: mediawiki
 
-run: 20261210-075249-1f76
+run: 20261210-182605-844a
 
-deployed-at: '2026-12-10T07:56:06+00:00'
+deployed-at: '2026-12-10T18:26:23+00:00'
 
 deployed-by: thomas@staging-us-east-021
 
-config: 5c1e1db8ed0a8127c2393b80d368b33124f4d1db
+config: 7fca9c9113af1f49b04be368be39449715a31af1
 
 composer:
   '1.47':
@@ -17,8 +17,8 @@ repos:
     path: config
     url: https://github.com/WikiOasis/mw-config.git
     branch: main
-    base: 4829dcb0f989918e27554791e0b001f7d1c36e03
-    head: 4829dcb0f989918e27554791e0b001f7d1c36e03
+    base: 5072080fe31e5332e8f0a5b80cdc940a5c9d03a9
+    head: 5072080fe31e5332e8f0a5b80cdc940a5c9d03a9
   versions/1.47:
     path: .
     url: https://gerrit.wikimedia.org/r/mediawiki/core.git
